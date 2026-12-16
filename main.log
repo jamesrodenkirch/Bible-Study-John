@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  16 DEC 2026 06:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  16 DEC 2026 07:01
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1024,7 +1024,7 @@ $[]$
 
 
 
-<images/logo.png, id=23, 103.38625pt x 37.13875pt>
+<images/logo.png, id=22, 103.38625pt x 37.13875pt>
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 24.
@@ -3160,7 +3160,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 39.
+Package pdftex.def Info: images/logo.png  used on input line 42.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [75])
 
@@ -3338,15 +3338,15 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 18405 strings out of 473190
- 394061 string characters out of 5715801
+ 18415 strings out of 473190
+ 394493 string characters out of 5715801
  942974 words of memory out of 5000000
- 41107 multiletter control sequences out of 15000+600000
+ 41117 multiletter control sequences out of 15000+600000
  629810 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,23n,120p,10950b,734s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on main.pdf (91 pages, 1880181 bytes).
+Output written on main.pdf (91 pages, 1879944 bytes).
 PDF statistics:
  366 PDF objects out of 1000 (max. 8388607)
  239 compressed objects within 3 object streams

@@ -131,16 +131,16 @@
 \contentsline {section}{\nonumberline Overview Chart}{72}{}%
 \contentsline {subsection}{\nonumberline Book Theme:}{73}{}%
 \contentsline {section}{\nonumberline Feasts}{74}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Passover and the Festival of Unleavened Bread}{75}{}%
-\contentsline {subsection}{\nonumberline Biblical and historical background}{75}{}%
-\contentsline {subsection}{\nonumberline Passover in John}{75}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ The unnamed feast - John 5:1}{75}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ The Feast of Tabernacles or Booths}{75}{}%
-\contentsline {subsection}{\nonumberline Biblical and historical background}{75}{}%
-\contentsline {subsection}{\nonumberline Tabernacles in John}{76}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ The Feast of Dedication or Hanukkah}{76}{}%
-\contentsline {subsection}{\nonumberline Biblical and historical background}{76}{}%
-\contentsline {subsection}{\nonumberline Dedication in John}{76}{}%
+\contentsline {subsection}{\nonumberline Passover and the Festival of Unleavened Bread}{75}{}%
+\contentsline {subsubsection}{\nonumberline Biblical and historical background}{75}{}%
+\contentsline {subsubsection}{\nonumberline Passover in John}{75}{}%
+\contentsline {subsection}{\nonumberline The unnamed feast - John 5:1}{75}{}%
+\contentsline {subsection}{\nonumberline The Feast of Tabernacles or Booths}{75}{}%
+\contentsline {subsubsection}{\nonumberline Biblical and historical background}{75}{}%
+\contentsline {subsubsection}{\nonumberline Tabernacles in John}{76}{}%
+\contentsline {subsection}{\nonumberline The Feast of Dedication or Hanukkah}{76}{}%
+\contentsline {subsubsection}{\nonumberline Biblical and historical background}{76}{}%
+\contentsline {subsubsection}{\nonumberline Dedication in John}{76}{}%
 \contentsline {section}{\nonumberline I Am Statements}{77}{}%
 \contentsline {section}{\nonumberline Identity of Jesus}{78}{}%
 \contentsline {section}{\nonumberline Atlas and Travel Routes}{79}{}%
