@@ -1,0 +1,200 @@
+\documentclass[
+  paper=letterpaper,
+  fontsize=11pt,
+  twoside=true,
+  listof=totoc,
+  bibliography=totoc,
+  numbers=noenddot,
+  parskip=full,
+  open=any
+]{scrbook}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{dashrule} % For dashed lines
+\usepackage{pgffor}   % For repeating the lines easily
+\usepackage{multicol}
+\usepackage{xcolor}
+
+\usepackage{scrhack}
+\usepackage[automark]{scrlayer-scrpage}
+\pagestyle{scrheadings}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{amssymb}
+\usepackage{newunicodechar}
+\usepackage[greek,english]{babel}
+
+\rofoot[\pagemark]{\pagemark}
+\lefoot[\pagemark]{\pagemark}
+\cfoot[]{}
+
+\rohead*{\includegraphics[height=.5in]{images/logo.png}}
+\rehead*{\includegraphics[height=.5in]{images/logo.png}}
+
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{0}
+
+\raggedbottom
+
+\newcommand{\dashedlines}[2]{
+    \setlength{\parindent}{0pt}
+    \foreach \n in {1,...,#1}{
+        \color{lightgray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
+    }
+}
+
+\newcommand{\lexentry}[4]{%
+  \vspace{\baselineskip}
+  \noindent\begin{minipage}{\linewidth}
+
+    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill \color{gray}http://inductive.study/lexicon/\normalcolor\textbf{#3}%
+
+    \vspace{\baselineskip}
+
+    \begin{quote}
+      #4
+    \end{quote}
+
+    \questioninput{Definition}{5}
+
+    \questioninput{Notes}{3}
+
+  \end{minipage}
+
+  \vspace{\baselineskip}
+}
+
+
+\newcommand{\questioninput}[2]{
+  \addvspace{\baselineskip}
+  \noindent\begin{minipage}{\linewidth}
+    \textbf{#1}\\
+    \null\\
+
+    \setlength{\parindent}{0pt}
+    \foreach \n in {1,...,#2}{
+        \color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}\par
+    }
+  \end{minipage}
+  \addvspace{\baselineskip}
+}
+
+
+\newcommand{\lessonheader}[2]{
+  \chapter{\textcolor{gray}{Lesson #1:} #2}
+  \vspace{\baselineskip}
+}
+
+
+\newcommand{\lessonsection}[1]{
+  \addvspace{\baselineskip}
+  \section{$\blacktriangleright$ #1}
+  \addvspace{\baselineskip}
+}
+
+
+
+
+% Remove space before the chapter title
+\RedeclareSectionCommand[
+  beforeskip=0pt,
+  afterskip=.5em, % Change to 0pt or a small value like 1\baselineskip
+  afterindent=false,
+%    tocentryformat=\normalfont,
+  tocpagenumberformat=\normalfont
+]{chapter}
+
+\addtokomafont{disposition}{\rmfamily}
+
+
+\title{
+	\fontsize{45}{54}
+	\selectfont\bfseries
+	The Gospel of John
+}
+\subtitle{
+	\fontsize{30}{54}
+	\color{gray}\bfseries
+	\selectfont\normalfont 
+	An Inductive Bible Study
+}
+\author{}
+\date{}
+\publishers{
+    \includegraphics[width=6in]{images/title.png} \\
+    \vspace{0.5cm}
+}
+
+\BeforeStartingTOC[toc]{
+	\begin{multicols}{2}
+	\singlespacing
+}
+\AfterStartingTOC[toc]{
+	\end{multicols}
+	\onehalfspacing
+}
+
+\begin{document}
+
+\frontmatter
+\pagestyle{empty}
+\renewcommand*{\chapterpagestyle}{empty}
+
+\maketitle
+
+\cleardoublepage
+\tableofcontents
+\KOMAoptions{open=any}
+
+\mainmatter
+\pagestyle{scrheadings}
+\renewcommand*{\chapterpagestyle}{plain}
+
+
+\include{Lessons/L01.tex}
+\include{Lessons/L02.tex}
+\include{Lessons/L03.tex}
+\include{Lessons/L04.tex}
+\include{Lessons/L05.tex}
+\include{Lessons/L06.tex}
+\include{Lessons/L07.tex}
+\include{Lessons/L08.tex}
+\include{Lessons/L09.tex}
+\include{Lessons/L10.tex}
+\include{Lessons/L11.tex}
+\include{Lessons/L12.tex}
+\include{Lessons/L13.tex}
+\include{Lessons/L14.tex}
+\include{Lessons/L15.tex}
+\include{Lessons/L16.tex}
+\include{Lessons/L17.tex}
+\include{Lessons/L18.tex}
+\include{Lessons/L19.tex}
+\include{Lessons/L20.tex}
+\include{Lessons/L21.tex}
+\include{Lessons/L22.tex}
+\include{Lessons/L23.tex}
+\include{Lessons/L24.tex}
+\include{Lessons/L25.tex}
+\include{Lessons/L26.tex}
+\include{Lessons/L27.tex}
+\include{Lessons/L28.tex}
+
+
+\chapter{Apendix}
+
+
+
+
+
+
+
+\backmatter
+
+
+\end{document}
