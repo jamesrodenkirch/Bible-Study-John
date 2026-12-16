@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  15 DEC 2026 19:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  16 DEC 2026 06:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -292,9 +292,89 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/scrhack/scrhack.sty
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/xltabular/xltabular.sty
+Package: xltabular 2025/02/28 v0.2i `xltabular' package (hv,RN)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
+Package: array 2024/10/17 v2.6g Tabular extension package (FMi)
+\col@sep=\dimen172
+\ar@mcellbox=\box102
+\extrarowheight=\dimen173
+\NC@list=\toks28
+\extratabsurround=\skip68
+\backup@length=\skip69
+\ar@cellbox=\box103
+)
+\TX@col@width=\dimen174
+\TX@old@table=\dimen175
+\TX@old@col=\dimen176
+\TX@target=\dimen177
+\TX@delta=\dimen178
+\TX@cols=\count293
+\TX@ftn=\toks29
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/ltablex/ltablex.sty
+Package: ltablex 2014/08/13 v1.1 Modified tabularx
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
+\LTleft=\skip70
+\LTright=\skip71
+\LTpre=\skip72
+\LTpost=\skip73
+\LTchunksize=\count294
+\LTcapwidth=\dimen179
+\LT@head=\box104
+\LT@firsthead=\box105
+\LT@foot=\box106
+\LT@lastfoot=\box107
+\LT@gbox=\box108
+\LT@cols=\count295
+\LT@rows=\count296
+\c@LT@tables=\count297
+\c@LT@chunks=\count298
+\LT@p@ftn=\toks30
+)
+Class scrbook Info: longtable captions redefined on input line 143.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/multirow/multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip74
+\multirow@cntb=\count299
+\multirow@dima=\skip75
+\bigstrutjot=\dimen180
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+))
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/scrhack/scrhack.sty
 Package: scrhack 2024-09-04 v3.42 scrhack emulation package
- (/usr/local/texlive/2025/texmf-dist/tex/latex/setspaceenhanced/setspaceenhanced.sty
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/lscapeenhanced/lscapeenhanced.sty
+Package: lscapeenhanced 2024-04-16 v1.0 improved lscape package
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/xpatch/xpatch.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+Package: expl3 2025-01-18 L3 programming layer (loader) 
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count300
+\l__pdf_internal_box=\box109
+))
+Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+Package: xparse 2024-08-16 L3 Experimental document command parser
+))
+Package lscapeenhanced Info: \landscape patched to make \textheight change optional on input line 72.
+\@lscapeenhanced@textheight=\skip76
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/setspaceenhanced/setspaceenhanced.sty
 Package: setspaceenhanced 2024-11-12 v1.04 improved setspace package
 )) (/usr/local/texlive/2025/texmf-dist/tex/latex/koma-script/scrlayer-scrpage.sty
 Package: scrlayer-scrpage 2024/10/24 v3.43 KOMA-Script package (end user interface for scrlayer)
@@ -306,8 +386,8 @@ Package scrlayer-scrpage Info: Makeing stand-alone element `pagehead' from
 (scrlayer-scrpage)             alias to `pageheadfoot' on input line 1106.
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
-\inpenc@prehook=\toks28
-\inpenc@posthook=\toks29
+\inpenc@prehook=\toks31
+\inpenc@posthook=\toks32
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
 Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty
@@ -346,22 +426,13 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
 Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
- (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
-Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
- (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
-Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
-File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
-)
-Package graphics Info: Driver file: pdftex.def on input line 106.
-)
-\Gin@req@height=\dimen172
-\Gin@req@width=\dimen173
+\Gin@req@height=\dimen181
+\Gin@req@width=\dimen182
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
-\@emptytoks=\toks30
+\@emptytoks=\toks33
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
@@ -371,17 +442,17 @@ LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 Package: newunicodechar 2018/04/08 v1.2 Defining Unicode characters
 ) (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel.sty
 Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaTeX and XeLaTeX
-\babel@savecnt=\count293
-\U@D=\dimen174
+\babel@savecnt=\count301
+\U@D=\dimen183
 \l@unhyphenated=\language90
  (/usr/local/texlive/2025/texmf-dist/tex/generic/babel/txtbabel.def)
 \bbl@readstream=\read2
-\bbl@dirlevel=\count294
+\bbl@dirlevel=\count302
  (/usr/local/texlive/2025/texmf-dist/tex/generic/babel-greek/greek.ldf
 Language: greek 2023/10/13 1.15 Greek support for the babel system
-\bbl@monogreek=\count295
-\bbl@polygreek=\count296
-\bbl@ancientgreek=\count297
+\bbl@monogreek=\count303
+\bbl@polygreek=\count304
+\bbl@ancientgreek=\count305
  (/usr/local/texlive/2025/texmf-dist/tex/latex/greek-fontenc/lgrenc.def
 File: lgrenc.def 2023-09-12 2.5 LGR Greek font encoding definitions
 Now handling font encoding LGR ...
@@ -754,51 +825,47 @@ Package babel Info: Importing font and identification data for english
 Package babel Info: Importing font and identification data for greek
 (babel)             from babel-el.ini. Reported on input line 11.
 )
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 142.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 170.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
-File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
-\l__color_backend_stack_int=\count298
-\l__pdf_internal_box=\box102
 )
 
 LaTeX Warning: Unused global option(s):
     [paper].
 
-(./main.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05.aux) (./Lessons/L06.aux) (./Lessons/L07.aux) (./Lessons/L08.aux) (./Lessons/L09.aux) (./Lessons/L10.aux) (./Lessons/L11.aux) (./Lessons/L12.aux) (./Lessons/L13.aux) (./Lessons/L14.aux) (./Lessons/L15.aux) (./Lessons/L16.aux) (./Lessons/L17.aux) (./Lessons/L18.aux) (./Lessons/L19.aux) (./Lessons/L20.aux) (./Lessons/L21.aux) (./Lessons/L22.aux) (./Lessons/L23.aux) (./Lessons/L24.aux) (./Lessons/L25.aux) (./Lessons/L26.aux) (./Lessons/L27.aux) (./Lessons/L28.aux))
+(./main.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05.aux) (./Lessons/L06.aux) (./Lessons/L07.aux) (./Lessons/L08.aux) (./Lessons/L09.aux) (./Lessons/L10.aux) (./Lessons/L11.aux) (./Lessons/L12.aux) (./Lessons/L13.aux) (./Lessons/L14.aux) (./Lessons/L15.aux) (./Lessons/L16.aux) (./Lessons/L17.aux) (./Lessons/L18.aux) (./Lessons/L19.aux) (./Lessons/L20.aux) (./Lessons/L21.aux) (./Lessons/L22.aux) (./Lessons/L23.aux) (./Lessons/L24.aux) (./Lessons/L25.aux) (./Lessons/L26.aux) (./Lessons/L27.aux) (./Lessons/L28.aux) (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/infographics.aux))
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 142.
-LaTeX Font Info:    ... okay on input line 142.
-LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 142.
-LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 142.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 170.
+LaTeX Font Info:    ... okay on input line 170.
+LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 170.
+LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 170.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/cbfonts-fd/lgrcmr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
-LaTeX Font Info:    ... okay on input line 142.
-Package scrbase Info: activating english \partname on input line 142.
-Package scrbase Info: activating english \chaptername on input line 142.
-Package scrbase Info: activating english \appendixname on input line 142.
-Package scrbase Info: activating english \figurename on input line 142.
-Package scrbase Info: activating english \tablename on input line 142.
-Package scrbase Info: activating english \contentsname on input line 142.
-Package scrbase Info: activating english \listfigurename on input line 142.
-Package scrbase Info: activating english \listtablename on input line 142.
-Package scrbase Info: activating english \bibname on input line 142.
-Package scrbase Info: activating english \indexname on input line 142.
+LaTeX Font Info:    ... okay on input line 170.
+Package scrbase Info: activating english \partname on input line 170.
+Package scrbase Info: activating english \chaptername on input line 170.
+Package scrbase Info: activating english \appendixname on input line 170.
+Package scrbase Info: activating english \figurename on input line 170.
+Package scrbase Info: activating english \tablename on input line 170.
+Package scrbase Info: activating english \contentsname on input line 170.
+Package scrbase Info: activating english \listfigurename on input line 170.
+Package scrbase Info: activating english \listtablename on input line 170.
+Package scrbase Info: activating english \bibname on input line 170.
+Package scrbase Info: activating english \indexname on input line 170.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -836,17 +903,17 @@ Package scrbase Info: activating english \indexname on input line 142.
 
 (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count299
-\scratchdimen=\dimen175
-\scratchbox=\box103
-\nofMPsegments=\count300
-\nofMParguments=\count301
-\everyMPshowfont=\toks31
-\MPscratchCnt=\count302
-\MPscratchDim=\dimen176
-\MPnumerator=\count303
-\makeMPintoPDFobject=\count304
-\everyMPtoPDFconversion=\toks32
+\scratchcounter=\count306
+\scratchdimen=\dimen184
+\scratchbox=\box110
+\nofMPsegments=\count307
+\nofMParguments=\count308
+\everyMPshowfont=\toks34
+\MPscratchCnt=\count309
+\MPscratchDim=\dimen185
+\MPnumerator=\count310
+\makeMPintoPDFobject=\count311
+\everyMPtoPDFconversion=\toks35
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
  (/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty
@@ -868,44 +935,44 @@ Package grfext Info: Graphics extension search list:
  (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 149.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 149.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 149.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 149.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 149.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 149.
+(Font)              <14.4> on input line 176.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 149.
+(Font)              <10> on input line 176.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 149.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 149.
+(Font)              <7> on input line 176.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 149.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 176.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 <images/title.png, id=1, 325.215pt x 227.6505pt>
 File: images/title.png Graphic file (type png)
 <use images/title.png>
-Package pdftex.def Info: images/title.png  used on input line 149.
+Package pdftex.def Info: images/title.png  used on input line 176.
 (pdftex.def)             Requested size: 433.62pt x 303.5564pt.
 
 
@@ -920,7 +987,14 @@ Package pdftex.def Info: images/title.png  used on input line 149.
 [2
 
 
-] (./main.toc)
+] (./main.toc
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 131.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 131.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 131.
+)
 \tf@toc=\write3
 \openout3 = `main.toc'.
 
@@ -943,12 +1017,6 @@ Underfull \hbox (badness 10000) in paragraph at lines 23--23
 
  []
 
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 23.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 23.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 23.
 
 Overfull \hbox (10.95pt too wide) in paragraph at lines 23--23
 $[]$ 
@@ -956,7 +1024,7 @@ $[]$
 
 
 
-<images/logo.png, id=22, 103.38625pt x 37.13875pt>
+<images/logo.png, id=23, 103.38625pt x 37.13875pt>
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 24.
@@ -1001,13 +1069,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 159.
+Package pdftex.def Info: images/logo.png  used on input line 184.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [2]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 159.
+Package pdftex.def Info: images/logo.png  used on input line 184.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [3]
 \openout2 = `Lessons/L02.aux'.
@@ -1085,7 +1153,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 160.
+Package pdftex.def Info: images/logo.png  used on input line 185.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [6]
 \openout2 = `Lessons/L03.aux'.
@@ -1276,7 +1344,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 161.
+Package pdftex.def Info: images/logo.png  used on input line 186.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [11
 
@@ -1310,7 +1378,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 162.
+Package pdftex.def Info: images/logo.png  used on input line 187.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [13
 
@@ -1666,13 +1734,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 163.
+Package pdftex.def Info: images/logo.png  used on input line 188.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [23]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 163.
+Package pdftex.def Info: images/logo.png  used on input line 188.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [24]
 \openout2 = `Lessons/L06.aux'.
@@ -1980,7 +2048,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 164.
+Package pdftex.def Info: images/logo.png  used on input line 189.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [33]
 \openout2 = `Lessons/L07.aux'.
@@ -2129,7 +2197,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 165.
+Package pdftex.def Info: images/logo.png  used on input line 190.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [37]
 \openout2 = `Lessons/L08.aux'.
@@ -2278,7 +2346,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 166.
+Package pdftex.def Info: images/logo.png  used on input line 191.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [41]
 \openout2 = `Lessons/L09.aux'.
@@ -2427,7 +2495,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 167.
+Package pdftex.def Info: images/logo.png  used on input line 192.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [45]
 \openout2 = `Lessons/L10.aux'.
@@ -2576,7 +2644,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 168.
+Package pdftex.def Info: images/logo.png  used on input line 193.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [49]
 \openout2 = `Lessons/L11.aux'.
@@ -2725,7 +2793,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 169.
+Package pdftex.def Info: images/logo.png  used on input line 194.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [53]
 \openout2 = `Lessons/L12.aux'.
@@ -2736,7 +2804,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 170.
+Package pdftex.def Info: images/logo.png  used on input line 195.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [54
 
@@ -2752,7 +2820,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 171.
+Package pdftex.def Info: images/logo.png  used on input line 196.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [55
 
@@ -2768,7 +2836,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 172.
+Package pdftex.def Info: images/logo.png  used on input line 197.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [56
 
@@ -2784,7 +2852,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 173.
+Package pdftex.def Info: images/logo.png  used on input line 198.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [57
 
@@ -2800,7 +2868,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 174.
+Package pdftex.def Info: images/logo.png  used on input line 199.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [58
 
@@ -2816,7 +2884,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 175.
+Package pdftex.def Info: images/logo.png  used on input line 200.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [59
 
@@ -2832,7 +2900,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 176.
+Package pdftex.def Info: images/logo.png  used on input line 201.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [60
 
@@ -2848,7 +2916,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 177.
+Package pdftex.def Info: images/logo.png  used on input line 202.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [61
 
@@ -2864,7 +2932,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 178.
+Package pdftex.def Info: images/logo.png  used on input line 203.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [62
 
@@ -2880,7 +2948,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 179.
+Package pdftex.def Info: images/logo.png  used on input line 204.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [63
 
@@ -2896,7 +2964,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 180.
+Package pdftex.def Info: images/logo.png  used on input line 205.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [64
 
@@ -2912,7 +2980,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 181.
+Package pdftex.def Info: images/logo.png  used on input line 206.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [65
 
@@ -2928,7 +2996,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 182.
+Package pdftex.def Info: images/logo.png  used on input line 207.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [66
 
@@ -2944,7 +3012,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 183.
+Package pdftex.def Info: images/logo.png  used on input line 208.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [67
 
@@ -2960,7 +3028,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 184.
+Package pdftex.def Info: images/logo.png  used on input line 209.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [68
 
@@ -2976,7 +3044,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 185.
+Package pdftex.def Info: images/logo.png  used on input line 210.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [69
 
@@ -2992,7 +3060,7 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 186.
+Package pdftex.def Info: images/logo.png  used on input line 211.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [70
 
@@ -3005,31 +3073,283 @@ chapter without number
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 197.
+Package pdftex.def Info: images/logo.png  used on input line 216.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [71
 
 
 
-] (./main.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05.aux) (./Lessons/L06.aux) (./Lessons/L07.aux) (./Lessons/L08.aux) (./Lessons/L09.aux) (./Lessons/L10.aux) (./Lessons/L11.aux) (./Lessons/L12.aux) (./Lessons/L13.aux) (./Lessons/L14.aux) (./Lessons/L15.aux) (./Lessons/L16.aux) (./Lessons/L17.aux) (./Lessons/L18.aux) (./Lessons/L19.aux) (./Lessons/L20.aux) (./Lessons/L21.aux) (./Lessons/L22.aux) (./Lessons/L23.aux) (./Lessons/L24.aux) (./Lessons/L25.aux) (./Lessons/L26.aux) (./Lessons/L27.aux) (./Lessons/L28.aux))
+]
+\openout2 = `Appendix/overviewchart.aux'.
+
+ (./Appendix/overviewchart.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--6
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--8
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--10
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 34--34
+
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 34--34
+$[]$ 
+ []
+
+
+Overfull \vbox (1.69965pt too high) detected at line 103
+ []
+
+
+Overfull \vbox (1.69965pt too high) detected at line 103
+ []
+
+
+Overfull \vbox (1.69965pt too high) detected at line 103
+ []
+
+)
+Overfull \hbox (10.95pt too wide) in paragraph at lines 38--216
+[] 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 216.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[72
+
+]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 216.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[73]
+\openout2 = `Appendix/feasts.aux'.
+
+ (./Appendix/feasts.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[74
+
+
+
+]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 39.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[75])
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 217.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[76]
+\openout2 = `Appendix/iamstatements.aux'.
+
+ (./Appendix/iamstatements.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
+$[]$ 
+ []
+
+)
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 218.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[77
+
+
+
+]
+\openout2 = `Appendix/identityofjesus.aux'.
+
+ (./Appendix/identityofjesus.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
+$[]$ 
+ []
+
+)
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 219.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[78
+
+
+
+]
+\openout2 = `Appendix/atlasandtravelroutes.aux'.
+
+ (./Appendix/atlasandtravelroutes.tex
+<images/atlas1.png, id=279, 406.3983pt x 497.6994pt>
+File: images/atlas1.png Graphic file (type png)
+<use images/atlas1.png>
+Package pdftex.def Info: images/atlas1.png  used on input line 7.
+(pdftex.def)             Requested size: 469.75499pt x 575.31923pt.
+
+Overfull \hbox (27.73703pt too wide) in paragraph at lines 7--8
+[][] 
+ []
+
+
+Overfull \hbox (0.75172pt too wide) in paragraph at lines 88--88
+[]|\T1/lmr/bx/n/10.95 Scripture|  
+ []
+
+
+Overfull \hbox (0.75172pt too wide) in paragraph at lines 88--88
+[]|\T1/lmr/bx/n/10.95 Scripture|  
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 88.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[79
+
+
+
+ <./images/atlas1.png>]
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 88.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+ [80]
+<images/atlas2.png, id=287, 420.3705pt x 291.9708pt>
+File: images/atlas2.png Graphic file (type png)
+<use images/atlas2.png>
+Package pdftex.def Info: images/atlas2.png  used on input line 92.
+(pdftex.def)             Requested size: 469.75499pt x 326.28778pt.
+
+Overfull \hbox (27.73703pt too wide) in paragraph at lines 92--93
+[] 
+ []
+
+
+Overfull \hbox (5.32108pt too wide) in paragraph at lines 284--284
+[]|\T1/lmr/m/n/10.95 Capernaum|  
+ []
+
+
+Overfull \hbox (1.58057pt too wide) in paragraph at lines 284--284
+\T1/lmr/m/n/10.95 Jerusalem)|  
+ []
+
+
+Overfull \hbox (0.57628pt too wide) in paragraph at lines 284--284
+[]|\T1/lmr/m/n/10.95 Bethlehem|  
+ []
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 284.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[81 <./images/atlas2.png>]
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 284.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+ [82])
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 220.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[83]
+\openout2 = `Appendix/infographics.aux'.
+
+ (./Appendix/infographics.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 2.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[84
+
+
+
+]
+<images/Lesson5.png, id=302, 369.38pt x 662.475pt>
+File: images/Lesson5.png Graphic file (type png)
+<use images/Lesson5.png>
+Package pdftex.def Info: images/Lesson5.png  used on input line 6.
+(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/Lesson5.png Graphic file (type png)
+<use images/Lesson5.png>
+Package pdftex.def Info: images/Lesson5.png  used on input line 7.
+(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/Lesson5.png Graphic file (type png)
+<use images/Lesson5.png>
+Package pdftex.def Info: images/Lesson5.png  used on input line 8.
+(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[85
+
+ <./images/Lesson5.png>]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[86])
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 221.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[87] (./main.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05.aux) (./Lessons/L06.aux) (./Lessons/L07.aux) (./Lessons/L08.aux) (./Lessons/L09.aux) (./Lessons/L10.aux) (./Lessons/L11.aux) (./Lessons/L12.aux) (./Lessons/L13.aux) (./Lessons/L14.aux) (./Lessons/L15.aux) (./Lessons/L16.aux) (./Lessons/L17.aux) (./Lessons/L18.aux) (./Lessons/L19.aux) (./Lessons/L20.aux) (./Lessons/L21.aux) (./Lessons/L22.aux) (./Lessons/L23.aux) (./Lessons/L24.aux) (./Lessons/L25.aux) (./Lessons/L26.aux) (./Lessons/L27.aux) (./Lessons/L28.aux) (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/infographics.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
-L3 programming layer <2025-01-18>
+L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 17544 strings out of 473190
- 373876 string characters out of 5715801
- 886179 words of memory out of 5000000
- 40335 multiletter control sequences out of 15000+600000
- 620827 words of font info for 83 fonts, out of 8000000 for 9000
+ 18405 strings out of 473190
+ 394061 string characters out of 5715801
+ 942974 words of memory out of 5000000
+ 41107 multiletter control sequences out of 15000+600000
+ 629810 words of font info for 86 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,23n,107p,10950b,574s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on main.pdf (75 pages, 651245 bytes).
+ 108i,23n,120p,10950b,734s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on main.pdf (91 pages, 1880181 bytes).
 PDF statistics:
- 298 PDF objects out of 1000 (max. 8388607)
- 198 compressed objects within 2 object streams
+ 366 PDF objects out of 1000 (max. 8388607)
+ 239 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 11 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 26 words of extra memory for PDF output out of 10000 (max. 10000000)
 

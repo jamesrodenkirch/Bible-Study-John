@@ -44,7 +44,7 @@
 \contentsline {subsection}{\nonumberline 3. Reflect}{31}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{32}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Application}{33}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 7:} TBD}{34}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 7:} From Cana to the Temple}{34}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{34}{}%
 \contentsline {subsection}{\nonumberline 1. Read}{34}{}%
 \contentsline {subsection}{\nonumberline 2. Mark and List}{34}{}%
@@ -127,4 +127,26 @@
 \contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 27:} TBD}{69}{}%
 \contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 28:} TBD}{70}{}%
 \contentsline {chapter}{\nonumberline Apendix}{71}{}%
+\setcounter {tocdepth}{1}
+\contentsline {section}{\nonumberline Overview Chart}{72}{}%
+\contentsline {subsection}{\nonumberline Book Theme:}{73}{}%
+\contentsline {section}{\nonumberline Feasts}{74}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Passover and the Festival of Unleavened Bread}{75}{}%
+\contentsline {subsection}{\nonumberline Biblical and historical background}{75}{}%
+\contentsline {subsection}{\nonumberline Passover in John}{75}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ The unnamed feast - John 5:1}{75}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ The Feast of Tabernacles or Booths}{75}{}%
+\contentsline {subsection}{\nonumberline Biblical and historical background}{75}{}%
+\contentsline {subsection}{\nonumberline Tabernacles in John}{76}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ The Feast of Dedication or Hanukkah}{76}{}%
+\contentsline {subsection}{\nonumberline Biblical and historical background}{76}{}%
+\contentsline {subsection}{\nonumberline Dedication in John}{76}{}%
+\contentsline {section}{\nonumberline I Am Statements}{77}{}%
+\contentsline {section}{\nonumberline Identity of Jesus}{78}{}%
+\contentsline {section}{\nonumberline Atlas and Travel Routes}{79}{}%
+\contentsline {subsection}{\nonumberline 1. Regional Map \bbl@greek@ampersand Major Ministry Travel Routes}{79}{}%
+\contentsline {subsection}{\nonumberline 2. Chronological Travel Routes in the Gospel of John}{80}{}%
+\contentsline {subsection}{\nonumberline 3. Jerusalem Landmarks \bbl@greek@ampersand Passion Week Map}{81}{}%
+\contentsline {subsection}{\nonumberline 4. Complete Gazetteer of Places in the Gospel of John}{81}{}%
+\contentsline {section}{\nonumberline Infographics}{84}{}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

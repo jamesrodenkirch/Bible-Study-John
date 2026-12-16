@@ -16,6 +16,11 @@
 \usepackage{pgffor}   % For repeating the lines easily
 \usepackage{multicol}
 \usepackage{xcolor}
+\usepackage{xltabular}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{pdflscape}
 
 \usepackage{scrhack}
 \usepackage[automark]{scrlayer-scrpage}
@@ -85,8 +90,25 @@
 }
 
 
+\newcommand{\questionlessinput}[1]{
+  \addvspace{\baselineskip}
+  \noindent\begin{minipage}{\linewidth}
+    \setlength{\parindent}{0pt}
+    \foreach \n in {1,...,#1}{
+        \color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}\par
+    }
+  \end{minipage}
+  \addvspace{\baselineskip}
+}
+
+
 \newcommand{\lessonheader}[2]{
   \chapter{\textcolor{gray}{Lesson #1:} #2}
+  \vspace{\baselineskip}
+}
+
+\newcommand{\appendixheader}[1]{
+  \section{#1}
   \vspace{\baselineskip}
 }
 
@@ -98,6 +120,7 @@
 }
 
 
+\renewcommand{\arraystretch}{1.85}
 
 
 % Remove space before the chapter title
@@ -139,60 +162,63 @@
 	\onehalfspacing
 }
 
+
+
+
+
+
 \begin{document}
 
 \frontmatter
-\pagestyle{empty}
-\renewcommand*{\chapterpagestyle}{empty}
-
-\maketitle
-
-\cleardoublepage
-\tableofcontents
-\KOMAoptions{open=any}
+  \pagestyle{empty}
+  \renewcommand*{\chapterpagestyle}{empty}
+  \maketitle
+  \cleardoublepage
+  \tableofcontents
+  \KOMAoptions{open=any}
 
 \mainmatter
-\pagestyle{scrheadings}
-\renewcommand*{\chapterpagestyle}{plain}
+  \pagestyle{scrheadings}
+  \renewcommand*{\chapterpagestyle}{plain}
 
+  \include{Lessons/L01.tex}
+  \include{Lessons/L02.tex}
+  \include{Lessons/L03.tex}
+  \include{Lessons/L04.tex}
+  \include{Lessons/L05.tex}
+  \include{Lessons/L06.tex}
+  \include{Lessons/L07.tex}
+  \include{Lessons/L08.tex}
+  \include{Lessons/L09.tex}
+  \include{Lessons/L10.tex}
+  \include{Lessons/L11.tex}
+  \include{Lessons/L12.tex}
+  \include{Lessons/L13.tex}
+  \include{Lessons/L14.tex}
+  \include{Lessons/L15.tex}
+  \include{Lessons/L16.tex}
+  \include{Lessons/L17.tex}
+  \include{Lessons/L18.tex}
+  \include{Lessons/L19.tex}
+  \include{Lessons/L20.tex}
+  \include{Lessons/L21.tex}
+  \include{Lessons/L22.tex}
+  \include{Lessons/L23.tex}
+  \include{Lessons/L24.tex}
+  \include{Lessons/L25.tex}
+  \include{Lessons/L26.tex}
+  \include{Lessons/L27.tex}
+  \include{Lessons/L28.tex}
 
-\include{Lessons/L01.tex}
-\include{Lessons/L02.tex}
-\include{Lessons/L03.tex}
-\include{Lessons/L04.tex}
-\include{Lessons/L05.tex}
-\include{Lessons/L06.tex}
-\include{Lessons/L07.tex}
-\include{Lessons/L08.tex}
-\include{Lessons/L09.tex}
-\include{Lessons/L10.tex}
-\include{Lessons/L11.tex}
-\include{Lessons/L12.tex}
-\include{Lessons/L13.tex}
-\include{Lessons/L14.tex}
-\include{Lessons/L15.tex}
-\include{Lessons/L16.tex}
-\include{Lessons/L17.tex}
-\include{Lessons/L18.tex}
-\include{Lessons/L19.tex}
-\include{Lessons/L20.tex}
-\include{Lessons/L21.tex}
-\include{Lessons/L22.tex}
-\include{Lessons/L23.tex}
-\include{Lessons/L24.tex}
-\include{Lessons/L25.tex}
-\include{Lessons/L26.tex}
-\include{Lessons/L27.tex}
-\include{Lessons/L28.tex}
+  \chapter{Apendix}
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
 
-
-\chapter{Apendix}
-
-
-
-
-
-
+  \include{Appendix/overviewchart.tex}
+  \include{Appendix/feasts.tex}
+  \include{Appendix/iamstatements.tex}
+  \include{Appendix/identityofjesus.tex}
+  \include{Appendix/atlasandtravelroutes.tex}
+  \include{Appendix/infographics.tex}
 
 \backmatter
 
