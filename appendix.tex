@@ -30,6 +30,12 @@
 \usepackage{tabularx}
 \usepackage{xcolor}
 \usepackage{xltabular}
+\usepackage{stmaryrd}
+
+\newunicodechar{⌊}{\ensuremath{\lfloor}}
+\newunicodechar{⌋}{\ensuremath{\rfloor}}
+\newunicodechar{⟦}{\ensuremath{\llbracket}}
+\newunicodechar{⟧}{\ensuremath{\rrbracket}}
 
 \pagestyle{scrheadings}
 
@@ -51,10 +57,6 @@
 }
 \author{}
 \date{}
-% \publishers{
-%     \includegraphics[width=6in]{images/title.png} \\
-%     \vspace{0.5cm}
-% }
 
 % -----------------------------------------------
 % document
@@ -72,6 +74,8 @@
 \mainmatter
   \pagestyle{scrheadings}
   \renewcommand*{\chapterpagestyle}{plain}
+  \let\oldquote\quote
+  \renewcommand{\quote}{\oldquote\bfseries}
 
   \include{Appendix/overviewchart.tex}
   \include{Appendix/feasts.tex}
@@ -79,6 +83,7 @@
   \include{Appendix/identityofjesus.tex}
   \include{Appendix/atlasandtravelroutes.tex}
   \include{Appendix/infographics.tex}
+  \include{Appendix/observationworksheets.tex}
   
 \backmatter
 

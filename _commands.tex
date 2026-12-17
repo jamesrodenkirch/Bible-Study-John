@@ -69,3 +69,21 @@
   \section{$\blacktriangleright$ #1}%
   \addvspace{\baselineskip}%
 }
+
+\newcommand{\bibleverse}[1]{
+  \noindent\color{lightgray}\textsuperscript{#1}%
+  \normalcolor{}%
+}
+
+\newcommand{\biblechapter}[1]{
+  % \clearpage
+  \section{#1}%
+  \vspace{-0.75\baselineskip}%
+}
+
+\newcommand{\chaptertheme}{%
+  \addvspace{-0.25\baselineskip}%
+  \noindent\textbf{Theme:}~%
+  {\color{lightgray}\leaders\hbox{\hdashrule[0pt]{5pt}{0.5pt}{3pt 2pt}}\hfill\kern0pt}%
+  \par
+}
