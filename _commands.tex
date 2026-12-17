@@ -1,0 +1,71 @@
+\newcommand{\dashedlines}[2]{
+    \setlength{\parindent}{0pt}
+    \foreach \n in {1,...,#1}{
+        \noindent\color{lightgray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
+    }
+}
+
+\newcommand{\lexentry}[4]{%
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill {\color{gray}http://inductive.study/lexicon/}\textbf{#3}\par
+    \vspace{\baselineskip}%
+    \begin{quote}%
+      #4%
+    \end{quote}%
+    \questioninput{Definition}{5}%
+    \questioninput{Notes}{3}%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
+}
+
+
+\newcommand{\questioninput}[2]{%
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \textbf{#1}\par
+    \vspace{\baselineskip}%
+    \foreach \n in {1,...,#2}{%
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+    }%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
+}
+
+
+\newcommand{\questionlessinput}[1]{%
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \foreach \n in {1,...,#1}{%
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+    }%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
+}
+
+
+\newcommand{\lessonheader}[2]{%
+  \chapter{\textcolor{gray}{Lesson #1:} #2}%
+  \vspace{\baselineskip}%
+}
+
+\newcommand{\appendixheader}[1]{%
+  \chapter{#1}%
+  \vspace{\baselineskip}%
+}
+
+\newcommand{\lessonsection}[1]{%
+  \par
+  \addvspace{\baselineskip}%
+  \section{$\blacktriangleright$ #1}%
+  \addvspace{\baselineskip}%
+}

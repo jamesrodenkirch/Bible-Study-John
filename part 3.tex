@@ -1,0 +1,90 @@
+\documentclass[
+  paper=letterpaper,
+  fontsize=11pt,
+  twoside=true,
+  listof=totoc,
+  bibliography=totoc,
+  numbers=noenddot,
+  parskip=full,
+  open=any,
+  toc=chapterentrywithdots
+]{scrbook}
+
+\usepackage{amssymb}
+\usepackage{array}
+\usepackage[greek,english]{babel}
+\usepackage{dashrule}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{newunicodechar}
+\usepackage{pdflscape}
+\usepackage{pgffor}
+\usepackage{scrhack}
+\usepackage[automark]{scrlayer-scrpage}
+\usepackage{setspace}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{xltabular}
+
+\pagestyle{scrheadings}
+
+\input{_settings.tex}
+\input{_commands.tex}
+
+% ###############################################
+
+\title{
+	\fontsize{45}{54}
+	\selectfont\bfseries
+	The Gospel of John
+}
+\subtitle{
+	\fontsize{30}{54}
+	\color{gray}\bfseries
+	\selectfont\normalfont{}
+	Part 3
+}
+\author{}
+\date{}
+\publishers{
+    \includegraphics[width=6in]{images/title.png} \\
+    \vspace{0.5cm}
+}
+
+% -----------------------------------------------
+% document
+% -----------------------------------------------
+\begin{document}
+
+\frontmatter
+  \pagestyle{empty}
+  \renewcommand*{\chapterpagestyle}{empty}
+  \maketitle
+  \cleardoublepage{}
+  \tableofcontents
+  \KOMAoptions{open=any}
+
+\mainmatter
+  \pagestyle{scrheadings}
+  \renewcommand*{\chapterpagestyle}{plain}
+
+  \include{Lessons/L18/_control.tex}
+  \include{Lessons/L19/_control.tex}
+  \include{Lessons/L20/_control.tex}
+  \include{Lessons/L21/_control.tex}
+  \include{Lessons/L22/_control.tex}
+  \include{Lessons/L23/_control.tex}
+  \include{Lessons/L24/_control.tex}
+  \include{Lessons/L25/_control.tex}
+  \include{Lessons/L26/_control.tex}
+  \include{Lessons/L27/_control.tex}
+  \include{Lessons/L28/_control.tex}
+  
+\backmatter
+
+\end{document}

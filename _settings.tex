@@ -1,0 +1,38 @@
+
+% -----------------------------------------------
+% footer settings
+% -----------------------------------------------
+\lofoot{\color{lightgray}https://www.inductive.study}
+\rofoot[\pagemark]{\pagemark}
+\refoot{\color{lightgray}https://www.inductive.study}
+\lefoot[\pagemark]{\pagemark}
+\cfoot[]{}
+
+% -----------------------------------------------
+% header settings
+% -----------------------------------------------
+\rohead*{\includegraphics[height=.5in]{images/logo.png}}
+\rehead*{\includegraphics[height=.5in]{images/logo.png}}
+
+% -----------------------------------------------
+% table of contents settings
+% -----------------------------------------------
+\setcounter{secnumdepth}{-1}
+\setcounter{tocdepth}{0}
+
+% -----------------------------------------------
+% chapter title settings
+% -----------------------------------------------
+\RedeclareSectionCommand[
+  beforeskip=0pt,
+  afterskip=.5em,
+  afterindent=false,
+  tocpagenumberformat=\normalfont
+]{chapter}
+
+% -----------------------------------------------
+% page settings
+% -----------------------------------------------
+\raggedbottom 
+\addtokomafont{disposition}{\rmfamily}
+\renewcommand{\arraystretch}{1.85}
