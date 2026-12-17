@@ -6,134 +6,162 @@
   bibliography=totoc,
   numbers=noenddot,
   parskip=full,
-  open=any
+  open=any,
+  toc=chapterentrywithdots
 ]{scrbook}
 
-\usepackage[margin=1in]{geometry}
-\usepackage{setspace}
-\usepackage{parskip}
-\usepackage{dashrule} % For dashed lines
-\usepackage{pgffor}   % For repeating the lines easily
-\usepackage{multicol}
-\usepackage{xcolor}
-\usepackage{xltabular}
-\usepackage{tabularx}
-\usepackage{multirow}
+\usepackage{amssymb}
 \usepackage{array}
+\usepackage[greek,english]{babel}
+\usepackage{dashrule}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{newunicodechar}
 \usepackage{pdflscape}
-
+\usepackage{pgffor}
 \usepackage{scrhack}
 \usepackage[automark]{scrlayer-scrpage}
+\usepackage{setspace}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{xltabular}
+
 \pagestyle{scrheadings}
 
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage{graphicx}
-\usepackage{amssymb}
-\usepackage{newunicodechar}
-\usepackage[greek,english]{babel}
-
+% -----------------------------------------------
+% footer settings
+% -----------------------------------------------
+\lofoot{\color{lightgray}https://www.inductive.study}
 \rofoot[\pagemark]{\pagemark}
+\refoot{\color{lightgray}https://www.inductive.study}
 \lefoot[\pagemark]{\pagemark}
 \cfoot[]{}
 
+% -----------------------------------------------
+% header settings
+% -----------------------------------------------
 \rohead*{\includegraphics[height=.5in]{images/logo.png}}
 \rehead*{\includegraphics[height=.5in]{images/logo.png}}
 
+% -----------------------------------------------
+% table of contents settings
+% -----------------------------------------------
 \setcounter{secnumdepth}{-1}
 \setcounter{tocdepth}{0}
+\BeforeStartingTOC[toc]{
+  \setlength{\columnsep}{25pt}
+	\begin{multicols}{2}
+	\singlespacing{}
+}
+\AfterStartingTOC[toc]{
+	\end{multicols}
+	\onehalfspacing{}
+}
 
-\raggedbottom
+% -----------------------------------------------
+% chapter title settings
+% -----------------------------------------------
+\RedeclareSectionCommand[
+  beforeskip=0pt,
+  afterskip=.5em,
+  afterindent=false,
+  tocpagenumberformat=\normalfont
+]{chapter}
 
+% -----------------------------------------------
+% page settings
+% -----------------------------------------------
+\raggedbottom 
+\addtokomafont{disposition}{\rmfamily}
+\renewcommand{\arraystretch}{1.85}
+
+% ###############################################
+
+% -----------------------------------------------
+% helper commands
+% -----------------------------------------------
 \newcommand{\dashedlines}[2]{
     \setlength{\parindent}{0pt}
     \foreach \n in {1,...,#1}{
-        \color{lightgray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
+        \noindent\color{lightgray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
     }
 }
 
 \newcommand{\lexentry}[4]{%
-  \vspace{\baselineskip}
-  \noindent\begin{minipage}{\linewidth}
-
-    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill \color{gray}http://inductive.study/lexicon/\normalcolor\textbf{#3}%
-
-    \vspace{\baselineskip}
-
-    \begin{quote}
-      #4
-    \end{quote}
-
-    \questioninput{Definition}{5}
-
-    \questioninput{Notes}{3}
-
-  \end{minipage}
-
-  \vspace{\baselineskip}
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill {\color{gray}http://inductive.study/lexicon/}\textbf{#3}\par
+    \vspace{\baselineskip}%
+    \begin{quote}%
+      #4%
+    \end{quote}%
+    \questioninput{Definition}{5}%
+    \questioninput{Notes}{3}%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
 }
 
 
-\newcommand{\questioninput}[2]{
-  \addvspace{\baselineskip}
-  \noindent\begin{minipage}{\linewidth}
-    \textbf{#1}\\
-    \null\\
-
-    \setlength{\parindent}{0pt}
-    \foreach \n in {1,...,#2}{
-        \color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}\par
-    }
-  \end{minipage}
-  \addvspace{\baselineskip}
+\newcommand{\questioninput}[2]{%
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \textbf{#1}\par
+    \vspace{\baselineskip}%
+    \foreach \n in {1,...,#2}{%
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+    }%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
 }
 
 
-\newcommand{\questionlessinput}[1]{
-  \addvspace{\baselineskip}
-  \noindent\begin{minipage}{\linewidth}
-    \setlength{\parindent}{0pt}
-    \foreach \n in {1,...,#1}{
-        \color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}\par
-    }
-  \end{minipage}
-  \addvspace{\baselineskip}
+\newcommand{\questionlessinput}[1]{%
+  \par
+  \addvspace{\baselineskip}%
+  \noindent\begin{minipage}{\linewidth}%
+    \setlength{\parindent}{0pt}%
+    \foreach \n in {1,...,#1}{%
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+    }%
+  \end{minipage}%
+  \par
+  \addvspace{\baselineskip}%
 }
 
 
-\newcommand{\lessonheader}[2]{
-  \chapter{\textcolor{gray}{Lesson #1:} #2}
-  \vspace{\baselineskip}
+\newcommand{\lessonheader}[2]{%
+  \chapter{\textcolor{gray}{Lesson #1:} #2}%
+  \vspace{\baselineskip}%
 }
 
-\newcommand{\appendixheader}[1]{
-  \section{#1}
-  \vspace{\baselineskip}
+\newcommand{\appendixheader}[1]{%
+  \section{#1}%
+  \vspace{\baselineskip}%
 }
 
-
-\newcommand{\lessonsection}[1]{
-  \addvspace{\baselineskip}
-  \section{$\blacktriangleright$ #1}
-  \addvspace{\baselineskip}
+\newcommand{\lessonsection}[1]{%
+  \par
+  \addvspace{\baselineskip}%
+  \section{$\blacktriangleright$ #1}%
+  \addvspace{\baselineskip}%
 }
 
+% ###############################################
 
-\renewcommand{\arraystretch}{1.85}
-
-
-% Remove space before the chapter title
-\RedeclareSectionCommand[
-  beforeskip=0pt,
-  afterskip=.5em, % Change to 0pt or a small value like 1\baselineskip
-  afterindent=false,
-%    tocentryformat=\normalfont,
-  tocpagenumberformat=\normalfont
-]{chapter}
-
-\addtokomafont{disposition}{\rmfamily}
-
+% -----------------------------------------------
+% title page
+% -----------------------------------------------
 
 \title{
 	\fontsize{45}{54}
@@ -143,7 +171,7 @@
 \subtitle{
 	\fontsize{30}{54}
 	\color{gray}\bfseries
-	\selectfont\normalfont 
+	\selectfont\normalfont{}
 	An Inductive Bible Study
 }
 \author{}
@@ -153,27 +181,16 @@
     \vspace{0.5cm}
 }
 
-\BeforeStartingTOC[toc]{
-	\begin{multicols}{2}
-	\singlespacing
-}
-\AfterStartingTOC[toc]{
-	\end{multicols}
-	\onehalfspacing
-}
-
-
-
-
-
-
+% -----------------------------------------------
+% document
+% -----------------------------------------------
 \begin{document}
 
 \frontmatter
   \pagestyle{empty}
   \renewcommand*{\chapterpagestyle}{empty}
   \maketitle
-  \cleardoublepage
+  \cleardoublepage{}
   \tableofcontents
   \KOMAoptions{open=any}
 
@@ -185,30 +202,30 @@
   \include{Lessons/L02.tex}
   \include{Lessons/L03.tex}
   \include{Lessons/L04.tex}
-  \include{Lessons/L05.tex}
-  \include{Lessons/L06.tex}
-  \include{Lessons/L07.tex}
-  \include{Lessons/L08.tex}
-  \include{Lessons/L09.tex}
-  \include{Lessons/L10.tex}
-  \include{Lessons/L11.tex}
-  \include{Lessons/L12.tex}
-  \include{Lessons/L13.tex}
-  \include{Lessons/L14.tex}
-  \include{Lessons/L15.tex}
-  \include{Lessons/L16.tex}
-  \include{Lessons/L17.tex}
-  \include{Lessons/L18.tex}
-  \include{Lessons/L19.tex}
-  \include{Lessons/L20.tex}
-  \include{Lessons/L21.tex}
-  \include{Lessons/L22.tex}
-  \include{Lessons/L23.tex}
-  \include{Lessons/L24.tex}
-  \include{Lessons/L25.tex}
-  \include{Lessons/L26.tex}
-  \include{Lessons/L27.tex}
-  \include{Lessons/L28.tex}
+  \include{Lessons/L05/_control.tex}
+  \include{Lessons/L06/_control.tex}
+  \include{Lessons/L07/_control.tex}
+  \include{Lessons/L08/_control.tex}
+  \include{Lessons/L09/_control.tex}
+  \include{Lessons/L10/_control.tex}
+  \include{Lessons/L11/_control.tex}
+  \include{Lessons/L12/_control.tex}
+  \include{Lessons/L13/_control.tex}
+  \include{Lessons/L14/_control.tex}
+  \include{Lessons/L15/_control.tex}
+  \include{Lessons/L16/_control.tex}
+  \include{Lessons/L17/_control.tex}
+  \include{Lessons/L18/_control.tex}
+  \include{Lessons/L19/_control.tex}
+  \include{Lessons/L20/_control.tex}
+  \include{Lessons/L21/_control.tex}
+  \include{Lessons/L22/_control.tex}
+  \include{Lessons/L23/_control.tex}
+  \include{Lessons/L24/_control.tex}
+  \include{Lessons/L25/_control.tex}
+  \include{Lessons/L26/_control.tex}
+  \include{Lessons/L27/_control.tex}
+  \include{Lessons/L28/_control.tex}
 
   \chapter{Apendix}
   \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
