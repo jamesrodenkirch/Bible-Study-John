@@ -83,4 +83,10 @@
 \contentsline {subsection}{\nonumberline 3. Reflect}{61}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{61}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Application}{62}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Wrapping up Part 1: A Chiasmistic View}{64}{}%
+\contentsline {subsection}{\nonumberline What is a Chiasm}{64}{}%
+\contentsline {subsection}{\nonumberline What is the Chiasm in John 2-4?}{64}{}%
+\contentsline {subsection}{\nonumberline A/A': Water to Wine and Healing a Son}{65}{}%
+\contentsline {subsection}{\nonumberline B/B': Passover/Temple and The Savior of the World}{65}{}%
+\contentsline {subsection}{\nonumberline C/C': Nicodemus and The Baptist}{66}{}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

@@ -31,7 +31,7 @@
     \textbf{#1}\par
     \vspace{\baselineskip}%
     \foreach \n in {1,...,#2}{%
-      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
     }%
   \end{minipage}%
   \par
@@ -45,7 +45,7 @@
   \noindent\begin{minipage}{\linewidth}%
     \setlength{\parindent}{0pt}%
     \foreach \n in {1,...,#1}{%
-      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par
+      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
     }%
   \end{minipage}%
   \par
@@ -86,4 +86,13 @@
   \noindent\textbf{Theme:}~%
   {\color{lightgray}\leaders\hbox{\hdashrule[0pt]{5pt}{0.5pt}{3pt 2pt}}\hfill\kern0pt}%
   \par
+}
+
+\newcommand{\wink}{%
+  \tikz[baseline=-0.75ex]{
+    \draw (0,0) circle (1.05ex);
+    \fill (-0.35ex,0.35ex) circle (0.15ex);
+    \draw (0.15ex,0.35ex) -- (0.55ex,0.35ex);
+    \draw (-0.45ex,-0.2ex) arc (200:340:0.48ex);
+  }%
 }
