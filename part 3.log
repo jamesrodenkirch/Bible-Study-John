@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  16 DEC 2026 20:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 09:43
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -805,8 +805,183 @@ Package: longtable 2024-10-27 v4.22 Multi-page Table package (DPC)
 \LT@p@ftn=\toks33
 )
 Class scrbook Info: longtable captions redefined on input line 143.
-)) (./_settings.tex) (./_commands.tex)
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 62.
+)) (/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2024/10/22 version 6.4.1 text color boxes
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+\pgf@x=\dimen184
+\pgf@y=\dimen185
+\pgf@xa=\dimen186
+\pgf@ya=\dimen187
+\pgf@xb=\dimen188
+\pgf@yb=\dimen189
+\pgf@xc=\dimen190
+\pgf@yc=\dimen191
+\pgf@xd=\dimen192
+\pgf@yd=\dimen193
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count306
+\c@pgf@countb=\count307
+\c@pgf@countc=\count308
+\c@pgf@countd=\count309
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count310
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count311
+\pgfsyssoftpath@bigbuffer@items=\count312
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen194
+\pgf@picmaxx=\dimen195
+\pgf@picminy=\dimen196
+\pgf@picmaxy=\dimen197
+\pgf@pathminx=\dimen198
+\pgf@pathmaxx=\dimen199
+\pgf@pathminy=\dimen256
+\pgf@pathmaxy=\dimen257
+\pgf@xx=\dimen258
+\pgf@xy=\dimen259
+\pgf@yx=\dimen260
+\pgf@yy=\dimen261
+\pgf@zx=\dimen262
+\pgf@zy=\dimen263
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen264
+\pgf@path@lasty=\dimen265
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen266
+\pgf@shorten@start@additional=\dimen267
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box110
+\pgf@hbox=\box111
+\pgf@layerbox@main=\box112
+\pgf@picture@serial@count=\count313
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen268
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen269
+\pgf@pt@y=\dimen270
+\pgf@pt@temp=\dimen271
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen272
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen273
+\pgf@sys@shading@range@num=\count314
+\pgf@shadingcount=\count315
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box113
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box114
+) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen274
+\pgf@nodesepend=\dimen275
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count316
+\pgfplotmarksize=\dimen276
+)
+\tikz@lastx=\dimen277
+\tikz@lasty=\dimen278
+\tikz@lastxsaved=\dimen279
+\tikz@lastysaved=\dimen280
+\tikz@lastmovetox=\dimen281
+\tikz@lastmovetoy=\dimen282
+\tikzleveldistance=\dimen283
+\tikzsiblingdistance=\dimen284
+\tikz@figbox=\box115
+\tikz@figbox@bg=\box116
+\tikz@tempbox=\box117
+\tikz@tempbox@bg=\box118
+\tikztreelevel=\count317
+\tikznumberofchildren=\count318
+\tikznumberofcurrentchild=\count319
+\tikz@fig@count=\count320
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count321
+\pgfmatrixcurrentcolumn=\count322
+\pgf@matrix@numberofcolumns=\count323
+)
+\tikz@expandcount=\count324
+ (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks37
+\verbatim@line=\toks38
+\verbatim@in@stream=\read4
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)
+\@envbody=\toks39
+)
+\tcb@titlebox=\box119
+\tcb@upperbox=\box120
+\tcb@lowerbox=\box121
+\tcb@phantombox=\box122
+\c@tcbbreakpart=\count325
+\c@tcblayer=\count326
+\c@tcolorbox@number=\count327
+\l__tcobox_tmpa_box=\box123
+\l__tcobox_tmpa_dim=\dimen285
+\tcb@temp=\box124
+\tcb@temp=\box125
+\tcb@temp=\box126
+\tcb@temp=\box127
+) (./_settings.tex) (./_commands.tex)
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 63.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -817,36 +992,36 @@ LaTeX Warning: Unused global option(s):
 (./part 3.aux (./Lessons/L18/_control.aux) (./Lessons/L19/_control.aux) (./Lessons/L20/_control.aux) (./Lessons/L21/_control.aux) (./Lessons/L22/_control.aux) (./Lessons/L23/_control.aux) (./Lessons/L24/_control.aux) (./Lessons/L25/_control.aux) (./Lessons/L26/_control.aux) (./Lessons/L27/_control.aux) (./Lessons/L28/_control.aux))
 \openout1 = `"part 3.aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 62.
-LaTeX Font Info:    ... okay on input line 62.
-LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 62.
-LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 62.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 63.
+LaTeX Font Info:    ... okay on input line 63.
+LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 63.
+LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 63.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/cbfonts-fd/lgrcmr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
-LaTeX Font Info:    ... okay on input line 62.
-Package scrbase Info: activating english \partname on input line 62.
-Package scrbase Info: activating english \chaptername on input line 62.
-Package scrbase Info: activating english \appendixname on input line 62.
-Package scrbase Info: activating english \figurename on input line 62.
-Package scrbase Info: activating english \tablename on input line 62.
-Package scrbase Info: activating english \contentsname on input line 62.
-Package scrbase Info: activating english \listfigurename on input line 62.
-Package scrbase Info: activating english \listtablename on input line 62.
-Package scrbase Info: activating english \bibname on input line 62.
-Package scrbase Info: activating english \indexname on input line 62.
+LaTeX Font Info:    ... okay on input line 63.
+Package scrbase Info: activating english \partname on input line 63.
+Package scrbase Info: activating english \chaptername on input line 63.
+Package scrbase Info: activating english \appendixname on input line 63.
+Package scrbase Info: activating english \figurename on input line 63.
+Package scrbase Info: activating english \tablename on input line 63.
+Package scrbase Info: activating english \contentsname on input line 63.
+Package scrbase Info: activating english \listfigurename on input line 63.
+Package scrbase Info: activating english \listtablename on input line 63.
+Package scrbase Info: activating english \bibname on input line 63.
+Package scrbase Info: activating english \indexname on input line 63.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -884,61 +1059,61 @@ Package scrbase Info: activating english \indexname on input line 62.
 
 (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count306
-\scratchdimen=\dimen184
-\scratchbox=\box110
-\nofMPsegments=\count307
-\nofMParguments=\count308
-\everyMPshowfont=\toks34
-\MPscratchCnt=\count309
-\MPscratchDim=\dimen185
-\MPnumerator=\count310
-\makeMPintoPDFobject=\count311
-\everyMPtoPDFconversion=\toks35
+\scratchcounter=\count328
+\scratchdimen=\dimen286
+\scratchbox=\box128
+\nofMPsegments=\count329
+\nofMParguments=\count330
+\everyMPshowfont=\toks40
+\MPscratchCnt=\count331
+\MPscratchDim=\dimen287
+\MPnumerator=\count332
+\makeMPintoPDFobject=\count333
+\everyMPtoPDFconversion=\toks41
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 68.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 68.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 68.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 68.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 68.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 68.
+(Font)              <14.4> on input line 69.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 68.
+(Font)              <10> on input line 69.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 68.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 68.
+(Font)              <7> on input line 69.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 68.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 69.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<images/title.png, id=1, 325.215pt x 227.6505pt>
+<images/title.png, id=4, 325.215pt x 227.6505pt>
 File: images/title.png Graphic file (type png)
 <use images/title.png>
-Package pdftex.def Info: images/title.png  used on input line 68.
+Package pdftex.def Info: images/title.png  used on input line 69.
 (pdftex.def)             Requested size: 433.62pt x 303.5564pt.
 
 
@@ -961,8 +1136,8 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <6> on input line 2.
 )
-\tf@toc=\write3
-\openout3 = `"part 3.toc"'.
+\tf@toc=\write4
+\openout4 = `"part 3.toc"'.
 
 
 
@@ -979,10 +1154,6 @@ LaTeX Font Info:    External font `lmex10' loaded for size
  (./Lessons/L18/_control.tex
 chapter without number
 (./Lessons/L18/observation.tex
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 16.
- (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ts1lmr.fd
-File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
 Overfull \hbox (10.95pt too wide) in paragraph at lines 35--35
 $[]$ 
  []
@@ -994,7 +1165,7 @@ $[]$
 
 
 
-<images/logo.png, id=22, 103.38625pt x 37.13875pt>
+<images/logo.png, id=25, 103.38625pt x 37.13875pt>
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 37.
@@ -1015,7 +1186,7 @@ Overfull \vbox (23.21503pt too high) has occurred while \output is active []
  [1
 
 
-{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc} <./images/logo.png>]
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc} <./images/logo.png>]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 42--42
 $[]$ 
  []
@@ -1026,6 +1197,10 @@ $[]$
  []
 
 ) (./Lessons/L18/interpretation.tex
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 5.
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ts1lmr.fd
+File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1037,7 +1212,7 @@ LaTeX Font Info:    Trying to load font information for LGR+lmr on input line 9.
 File: lgrlmr.fd 2017/07/29 v1.2 Scalable Greek Latin Modern Regular
 )
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1056,7 +1231,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 26.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[3]
+[3{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 26--26
 $[]$ 
  []
@@ -1075,13 +1250,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 76.
+Package pdftex.def Info: images/logo.png  used on input line 77.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [4]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 76.
+Package pdftex.def Info: images/logo.png  used on input line 77.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [5]
 \openout2 = `Lessons/L19/_control.aux'.
@@ -1127,7 +1302,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [7]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1165,13 +1340,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 77.
+Package pdftex.def Info: images/logo.png  used on input line 78.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [9]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 77.
+Package pdftex.def Info: images/logo.png  used on input line 78.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [10]
 \openout2 = `Lessons/L20/_control.aux'.
@@ -1217,7 +1392,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [12]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1255,13 +1430,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 78.
+Package pdftex.def Info: images/logo.png  used on input line 79.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [14]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 78.
+Package pdftex.def Info: images/logo.png  used on input line 79.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [15]
 \openout2 = `Lessons/L21/_control.aux'.
@@ -1307,7 +1482,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [17]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1345,13 +1520,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 79.
+Package pdftex.def Info: images/logo.png  used on input line 80.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [19]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 79.
+Package pdftex.def Info: images/logo.png  used on input line 80.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [20]
 \openout2 = `Lessons/L22/_control.aux'.
@@ -1397,7 +1572,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [22]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1435,13 +1610,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 80.
+Package pdftex.def Info: images/logo.png  used on input line 81.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [24]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 80.
+Package pdftex.def Info: images/logo.png  used on input line 81.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [25]
 \openout2 = `Lessons/L23/_control.aux'.
@@ -1487,7 +1662,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [27]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1525,13 +1700,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 81.
+Package pdftex.def Info: images/logo.png  used on input line 82.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [29]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 81.
+Package pdftex.def Info: images/logo.png  used on input line 82.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [30]
 \openout2 = `Lessons/L24/_control.aux'.
@@ -1577,7 +1752,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [32]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1615,13 +1790,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 82.
+Package pdftex.def Info: images/logo.png  used on input line 83.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [34]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 82.
+Package pdftex.def Info: images/logo.png  used on input line 83.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [35]
 \openout2 = `Lessons/L25/_control.aux'.
@@ -1667,7 +1842,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [37]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1705,13 +1880,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 83.
+Package pdftex.def Info: images/logo.png  used on input line 84.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [39]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 83.
+Package pdftex.def Info: images/logo.png  used on input line 84.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [40]
 \openout2 = `Lessons/L26/_control.aux'.
@@ -1757,7 +1932,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [42]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1795,13 +1970,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 84.
+Package pdftex.def Info: images/logo.png  used on input line 85.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [44]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 84.
+Package pdftex.def Info: images/logo.png  used on input line 85.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [45]
 \openout2 = `Lessons/L27/_control.aux'.
@@ -1847,7 +2022,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [47]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1885,13 +2060,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 85.
+Package pdftex.def Info: images/logo.png  used on input line 86.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [49]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 85.
+Package pdftex.def Info: images/logo.png  used on input line 86.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [50]
 \openout2 = `Lessons/L28/_control.aux'.
@@ -1937,7 +2112,7 @@ Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [52]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
+[] 
  []
 
 
@@ -1975,13 +2150,13 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 86.
+Package pdftex.def Info: images/logo.png  used on input line 87.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [54]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 86.
+Package pdftex.def Info: images/logo.png  used on input line 87.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [55] (./part 3.aux (./Lessons/L18/_control.aux) (./Lessons/L19/_control.aux) (./Lessons/L20/_control.aux) (./Lessons/L21/_control.aux) (./Lessons/L22/_control.aux) (./Lessons/L23/_control.aux) (./Lessons/L24/_control.aux) (./Lessons/L25/_control.aux) (./Lessons/L26/_control.aux) (./Lessons/L27/_control.aux) (./Lessons/L28/_control.aux))
  ***********
@@ -1990,18 +2165,18 @@ L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 17586 strings out of 473190
- 379335 string characters out of 5715801
- 889176 words of memory out of 5000000
- 40386 multiletter control sequences out of 15000+600000
+ 24396 strings out of 473190
+ 543243 string characters out of 5715801
+ 1047438 words of memory out of 5000000
+ 47061 multiletter control sequences out of 15000+600000
  620827 words of font info for 83 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,24n,120p,10952b,563s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on "part 3.pdf" (59 pages, 574964 bytes).
+</usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
+Output written on "part 3.pdf" (59 pages, 580216 bytes).
 PDF statistics:
- 240 PDF objects out of 1000 (max. 8388607)
- 158 compressed objects within 2 object streams
+ 249 PDF objects out of 1000 (max. 8388607)
+ 165 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 11 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 23 words of extra memory for PDF output out of 10000 (max. 10000000)
 

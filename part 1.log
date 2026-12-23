@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  22 DEC 2026 10:37
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 09:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -953,8 +953,35 @@ File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
 \tikz@expandcount=\count324
  (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
-))) (./_settings.tex) (./_commands.tex)
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 63.
+))) (/usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+Package: tcolorbox 2024/10/22 version 6.4.1 text color boxes
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks37
+\verbatim@line=\toks38
+\verbatim@in@stream=\read4
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/environ/environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+ (/usr/local/texlive/2025/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)
+\@envbody=\toks39
+)
+\tcb@titlebox=\box119
+\tcb@upperbox=\box120
+\tcb@lowerbox=\box121
+\tcb@phantombox=\box122
+\c@tcbbreakpart=\count325
+\c@tcblayer=\count326
+\c@tcolorbox@number=\count327
+\l__tcobox_tmpa_box=\box123
+\l__tcobox_tmpa_dim=\dimen285
+\tcb@temp=\box124
+\tcb@temp=\box125
+\tcb@temp=\box126
+\tcb@temp=\box127
+) (./_settings.tex) (./_commands.tex)
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 64.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -965,36 +992,36 @@ LaTeX Warning: Unused global option(s):
 (./part 1.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05/_control.aux) (./Lessons/L06/_control.aux) (./Lessons/L07/_control.aux) (./Lessons/L08/_control.aux) (./Lessons/L09/_control.aux))
 \openout1 = `"part 1.aux"'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 63.
-LaTeX Font Info:    ... okay on input line 63.
-LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 63.
-LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 63.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 64.
+LaTeX Font Info:    ... okay on input line 64.
+LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 64.
+LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 64.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/cbfonts-fd/lgrcmr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
-LaTeX Font Info:    ... okay on input line 63.
-Package scrbase Info: activating english \partname on input line 63.
-Package scrbase Info: activating english \chaptername on input line 63.
-Package scrbase Info: activating english \appendixname on input line 63.
-Package scrbase Info: activating english \figurename on input line 63.
-Package scrbase Info: activating english \tablename on input line 63.
-Package scrbase Info: activating english \contentsname on input line 63.
-Package scrbase Info: activating english \listfigurename on input line 63.
-Package scrbase Info: activating english \listtablename on input line 63.
-Package scrbase Info: activating english \bibname on input line 63.
-Package scrbase Info: activating english \indexname on input line 63.
+LaTeX Font Info:    ... okay on input line 64.
+Package scrbase Info: activating english \partname on input line 64.
+Package scrbase Info: activating english \chaptername on input line 64.
+Package scrbase Info: activating english \appendixname on input line 64.
+Package scrbase Info: activating english \figurename on input line 64.
+Package scrbase Info: activating english \tablename on input line 64.
+Package scrbase Info: activating english \contentsname on input line 64.
+Package scrbase Info: activating english \listfigurename on input line 64.
+Package scrbase Info: activating english \listtablename on input line 64.
+Package scrbase Info: activating english \bibname on input line 64.
+Package scrbase Info: activating english \indexname on input line 64.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1032,61 +1059,61 @@ Package scrbase Info: activating english \indexname on input line 63.
 
 (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count325
-\scratchdimen=\dimen285
-\scratchbox=\box119
-\nofMPsegments=\count326
-\nofMParguments=\count327
-\everyMPshowfont=\toks37
-\MPscratchCnt=\count328
-\MPscratchDim=\dimen286
-\MPnumerator=\count329
-\makeMPintoPDFobject=\count330
-\everyMPtoPDFconversion=\toks38
+\scratchcounter=\count328
+\scratchdimen=\dimen286
+\scratchbox=\box128
+\nofMPsegments=\count329
+\nofMParguments=\count330
+\everyMPshowfont=\toks40
+\MPscratchCnt=\count331
+\MPscratchDim=\dimen287
+\MPnumerator=\count332
+\makeMPintoPDFobject=\count333
+\everyMPtoPDFconversion=\toks41
 ) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 69.
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 69.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 69.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 69.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 69.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <14.4> on input line 69.
+(Font)              <14.4> on input line 70.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 69.
+(Font)              <10> on input line 70.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 69.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 69.
+(Font)              <7> on input line 70.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 69.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 70.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 <images/title.png, id=4, 325.215pt x 227.6505pt>
 File: images/title.png Graphic file (type png)
 <use images/title.png>
-Package pdftex.def Info: images/title.png  used on input line 69.
+Package pdftex.def Info: images/title.png  used on input line 70.
 (pdftex.def)             Requested size: 433.62pt x 303.5564pt.
 
 
@@ -1174,7 +1201,7 @@ Package pdftex.def Info: images/logo.png  used on input line 30.
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 77.
+Package pdftex.def Info: images/logo.png  used on input line 78.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [3]
 \openout2 = `Lessons/L02.aux'.
@@ -1227,7 +1254,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 78.
+Package pdftex.def Info: images/logo.png  used on input line 79.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [6]
 \openout2 = `Lessons/L03.aux'.
@@ -1399,7 +1426,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 79.
+Package pdftex.def Info: images/logo.png  used on input line 80.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [11
 
@@ -1428,7 +1455,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 80.
+Package pdftex.def Info: images/logo.png  used on input line 81.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [13
 
@@ -1438,12 +1465,12 @@ Package pdftex.def Info: images/logo.png  used on input line 80.
  (./Lessons/L05/_control.tex
 chapter without number
 (./Lessons/L05/observation.tex
-Overfull \hbox (10.95pt too wide) in paragraph at lines 30--30
+Overfull \hbox (10.95pt too wide) in paragraph at lines 29--29
 $[]$ 
  []
 
 
-Overfull \hbox (10.95pt too wide) in paragraph at lines 31--31
+Overfull \hbox (10.95pt too wide) in paragraph at lines 30--30
 $[]$ 
  []
 
@@ -1451,7 +1478,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 32.
+Package pdftex.def Info: images/logo.png  used on input line 31.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [14
 
@@ -1459,7 +1486,12 @@ Package pdftex.def Info: images/logo.png  used on input line 32.
 
 
 ]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 37--37
+Overfull \hbox (10.95pt too wide) in paragraph at lines 36--36
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 42--42
 $[]$ 
  []
 
@@ -1474,17 +1506,17 @@ $[]$
  []
 
 
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 45.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[15]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 45--45
 $[]$ 
  []
 
 
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 46.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[15]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 46--46
 $[]$ 
  []
@@ -1496,11 +1528,6 @@ $[]$
 
 
 Overfull \hbox (10.95pt too wide) in paragraph at lines 48--48
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 49--49
 $[]$ 
  []
 
@@ -1519,36 +1546,16 @@ LaTeX Font Info:    Trying to load font information for LGR+lmr on input line 7.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/cbfonts-fd/lgrlmr.fd
 File: lgrlmr.fd 2017/07/29 v1.2 Scalable Greek Latin Modern Regular
 )
-Overfull \hbox (10.95pt too wide) in paragraph at lines 7--7
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 8--8
-$[]$ 
- []
-
-
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
+Package pdftex.def Info: images/logo.png  used on input line 8.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [17{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
-$[]$ 
- []
-
-
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 11.
+Package pdftex.def Info: images/logo.png  used on input line 10.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [18]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 19--19
@@ -1616,7 +1623,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 21.
+Package pdftex.def Info: images/logo.png  used on input line 14.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [21]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 32--32
@@ -1629,242 +1636,14 @@ $[]$
  []
 
 
-Overfull \hbox (10.95pt too wide) in paragraph at lines 4--4
-$[]$ 
- []
-
-
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 5.
+Package pdftex.def Info: images/logo.png  used on input line 4.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[22]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 5--5
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 7--7
-$[]$ 
- []
-
-))
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 81.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[23]
-\openout2 = `Lessons/L06/_control.aux'.
-
- (./Lessons/L06/_control.tex
-chapter without number
-(./Lessons/L06/observation.tex
-Overfull \hbox (10.95pt too wide) in paragraph at lines 28--28
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 29--29
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 30.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[24
-
-
-
+[22
 
 ]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 35--35
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 41--41
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 42--42
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 43--43
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 44.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[25]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 44--44
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 45--45
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 46--46
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 47--47
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 48--48
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 49--49
-$[]$ 
- []
-
-) (./Lessons/L06/interpretation.tex
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 1.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[26]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 11.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[27]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 11--11
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 12--12
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 13.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[28]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 21--21
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 22--22
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 23--23
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 24.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[29]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 24--24
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 25--25
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 26--26
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 37--37
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 38.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[30]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 50--50
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 52--52
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 53.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[31]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 53--53
-$[]$ 
- []
-
-) (./Lessons/L06/gospel.tex
-Overfull \hbox (10.95pt too wide) in paragraph at lines 8--8
-$[]$ 
- []
-
-) (./Lessons/L06/application.tex
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 1.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[32]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
-$[]$ 
- []
-
-
 Overfull \hbox (10.95pt too wide) in paragraph at lines 4--4
 $[]$ 
  []
@@ -1875,12 +1654,6 @@ $[]$
  []
 
 
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 6.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[33]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
 $[]$ 
  []
@@ -1896,12 +1669,18 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 82.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[34]
-\openout2 = `Lessons/L07/_control.aux'.
+[23]
 
- (./Lessons/L07/_control.tex
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 82.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[24]
+\openout2 = `Lessons/L06/_control.aux'.
+
+ (./Lessons/L06/_control.tex
 chapter without number
-(./Lessons/L07/observation.tex
+(./Lessons/L06/observation.tex
 Overfull \hbox (10.95pt too wide) in paragraph at lines 27--27
 $[]$ 
  []
@@ -1917,7 +1696,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 29.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[35
+[25
 
 
 
@@ -1948,7 +1727,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 43.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[36]
+[26]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 43--43
 $[]$ 
  []
@@ -1978,45 +1757,25 @@ Overfull \hbox (10.95pt too wide) in paragraph at lines 48--48
 $[]$ 
  []
 
-) (./Lessons/L07/interpretation.tex
+) (./Lessons/L06/interpretation.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[37]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
-$[]$ 
- []
-
-
+[27]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 11.
+Package pdftex.def Info: images/logo.png  used on input line 10.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[38]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 11--11
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 12--12
-$[]$ 
- []
-
-
+[28]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 13.
+Package pdftex.def Info: images/logo.png  used on input line 12.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[39]
+[29]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 21--21
 $[]$ 
  []
@@ -2037,13 +1796,18 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 24.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[40]
+[30]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 24--24
 $[]$ 
  []
 
 
-Overfull \hbox (10.95pt too wide) in paragraph at lines 33--33
+Overfull \hbox (10.95pt too wide) in paragraph at lines 25--25
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 26--26
 $[]$ 
  []
 
@@ -2058,23 +1822,39 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 38.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[41]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 38--38
+[31]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 50--50
 $[]$ 
  []
 
-) (./Lessons/L07/gospel.tex
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 52--52
 $[]$ 
  []
 
-) (./Lessons/L07/application.tex
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 53.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[32]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 53--53
+$[]$ 
+ []
+
+) (./Lessons/L06/gospel.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 8--8
+$[]$ 
+ []
+
+) (./Lessons/L06/application.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[42]
+[33]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
 $[]$ 
  []
@@ -2095,7 +1875,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 6.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[43]
+[34]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
 $[]$ 
  []
@@ -2111,7 +1891,202 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 83.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[35]
+\openout2 = `Lessons/L07/_control.aux'.
+
+ (./Lessons/L07/_control.tex
+chapter without number
+(./Lessons/L07/observation.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 26--26
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 27--27
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 28.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[36
+
+
+
+
+]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 33--33
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 39--39
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 40--40
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 41--41
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 42.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[37]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 42--42
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 43--43
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 44--44
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 45--45
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 46--46
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 47--47
+$[]$ 
+ []
+
+) (./Lessons/L07/interpretation.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 1.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[38]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 10.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[39]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 12.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[40]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 21--21
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 22--22
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 23--23
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 24.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[41]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 24--24
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 33--33
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 37--37
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 38.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[42]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 38--38
+$[]$ 
+ []
+
+) (./Lessons/L07/gospel.tex
+Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
+$[]$ 
+ []
+
+) (./Lessons/L07/application.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 1.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[43]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 3--3
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 4--4
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 5--5
+$[]$ 
+ []
+
+
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 6.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [44]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
+$[]$ 
+ []
+
+
+Overfull \hbox (10.95pt too wide) in paragraph at lines 7--7
+$[]$ 
+ []
+
+))
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 84.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[45]
 \openout2 = `Lessons/L08/_control.aux'.
 
  (./Lessons/L08/_control.tex
@@ -2127,7 +2102,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 33.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[45
+[46
 
 
 
@@ -2153,7 +2128,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 46.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[46]
+[47]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 46--46
 $[]$ 
  []
@@ -2189,34 +2164,24 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 52.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[47]
+[48]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 52--52
 $[]$ 
  []
 
 ) (./Lessons/L08/interpretation.tex
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
- []
-
-
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 10.
+Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[48]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
-$[]$ 
- []
-
-
+[49]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 18.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[49]
+[50]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 19--19
 $[]$ 
  []
@@ -2252,7 +2217,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 25.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[50]
+[51]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 25--25
 $[]$ 
  []
@@ -2271,10 +2236,10 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 5.
+Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[51]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
+[52]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
 $[]$ 
  []
 
@@ -2284,17 +2249,19 @@ $[]$
  []
 
 
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 4.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[53
+
+]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 4--4
 $[]$ 
  []
 
 
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 5.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[52]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 5--5
 $[]$ 
  []
@@ -2308,9 +2275,9 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 84.
+Package pdftex.def Info: images/logo.png  used on input line 85.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[53]
+[54]
 \openout2 = `Lessons/L09/_control.aux'.
 
  (./Lessons/L09/_control.tex
@@ -2331,7 +2298,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 33.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[54
+[55
 
 
 
@@ -2362,7 +2329,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 47.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[55]
+[56]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 47--47
 $[]$ 
  []
@@ -2393,50 +2360,25 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 6.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[56]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 9--9
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
-$[]$ 
- []
-
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 11.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [57]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 11--11
-$[]$ 
- []
-
-
-Overfull \hbox (10.95pt too wide) in paragraph at lines 12--12
-$[]$ 
- []
-
-
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 13.
+Package pdftex.def Info: images/logo.png  used on input line 10.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [58]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 13--13
-$[]$ 
- []
 
-
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 12.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[59]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 21.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[59]
+[60]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 22--22
 $[]$ 
  []
@@ -2472,7 +2414,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 28.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[60]
+[61]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 28--28
 $[]$ 
  []
@@ -2491,10 +2433,10 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 4.
+Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[61]
-Overfull \hbox (10.95pt too wide) in paragraph at lines 11--11
+[62]
+Overfull \hbox (10.95pt too wide) in paragraph at lines 10--10
 $[]$ 
  []
 
@@ -2514,7 +2456,9 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 6.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[62]
+[63
+
+]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
 $[]$ 
  []
@@ -2535,13 +2479,13 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 12.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[63]
+[64]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 60.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[64
+[65
 
 ]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 83--83
@@ -2559,7 +2503,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 93.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[65
+[66
 
 ]
 Overfull \hbox (10.95pt too wide) in paragraph at lines 93--93
@@ -2575,27 +2519,27 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 85.
+Package pdftex.def Info: images/logo.png  used on input line 86.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[66] (./part 1.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05/_control.aux) (./Lessons/L06/_control.aux) (./Lessons/L07/_control.aux) (./Lessons/L08/_control.aux) (./Lessons/L09/_control.aux))
+[67] (./part 1.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05/_control.aux) (./Lessons/L06/_control.aux) (./Lessons/L07/_control.aux) (./Lessons/L08/_control.aux) (./Lessons/L09/_control.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 22196 strings out of 473190
- 482971 string characters out of 5715801
- 1002319 words of memory out of 5000000
- 44936 multiletter control sequences out of 15000+600000
+ 24285 strings out of 473190
+ 537715 string characters out of 5715801
+ 1051569 words of memory out of 5000000
+ 47011 multiletter control sequences out of 15000+600000
  620827 words of font info for 83 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,24n,120p,10952b,565s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,24n,120p,10952b,592s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on "part 1.pdf" (70 pages, 726321 bytes).
+Output written on "part 1.pdf" (71 pages, 731945 bytes).
 PDF statistics:
- 284 PDF objects out of 1000 (max. 8388607)
- 189 compressed objects within 2 object streams
+ 287 PDF objects out of 1000 (max. 8388607)
+ 191 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
  23 words of extra memory for PDF output out of 10000 (max. 10000000)
 

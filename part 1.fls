@@ -233,6 +233,14 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplo
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tcolorbox/tcolorbox.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/environ/environ.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/environ/environ.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/trimspaces/trimspaces.sty
+INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/trimspaces/trimspaces.sty
 INPUT ./_settings.tex
 INPUT ./_settings.tex
 INPUT _settings.tex
@@ -500,6 +508,10 @@ INPUT ./Lessons/L05/application.tex
 INPUT ./Lessons/L05/application.tex
 INPUT ./Lessons/L05/application.tex
 INPUT Lessons/L05/application.tex
+INPUT ./images/logo.png
+INPUT ./images/logo.png
+INPUT ./images/logo.png
+INPUT ./images/logo.png
 INPUT ./images/logo.png
 INPUT ./images/logo.png
 INPUT ./images/logo.png

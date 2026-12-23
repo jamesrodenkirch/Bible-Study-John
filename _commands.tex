@@ -8,16 +8,28 @@
 \newcommand{\lexentry}[4]{%
   \par
   \addvspace{\baselineskip}%
-  \noindent\begin{minipage}{\linewidth}%
+  \begin{tcolorbox}[
+    colframe=lightgray, % Border color
+    colback=white,      % Background color
+    boxrule=0.8pt,      % Border thickness
+    arc=4pt,            % Corner roundness (increase for rounder corners)
+    boxsep=0pt,         % Reset base padding so left/right/top/bottom control everything
+    left=10pt,
+    right=10pt,
+    top=10pt,
+    bottom=10pt,
+    before skip=0pt,    % Let your \addvspace handle outer vertical spacing
+    after skip=0pt
+  ]%
     \setlength{\parindent}{0pt}%
-    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill {\color{gray}http://inductive.study/lexicon/}\textbf{#3}\par
-    \vspace{\baselineskip}%
+    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill {\color{gray}https://inductive.study}\textbf{#3}\par
+    % \vspace{\baselineskip}%
     \begin{quote}%
       #4%
     \end{quote}%
-    \questioninput{Definition}{5}%
-    \questioninput{Notes}{3}%
-  \end{minipage}%
+    \questioninput{{\color{lightgray}Definition}}{5}%
+    \questioninput{{\color{lightgray}Notes}}{3}%
+  \end{tcolorbox}%
   \par
   \addvspace{\baselineskip}%
 }
