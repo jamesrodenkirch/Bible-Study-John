@@ -2,45 +2,44 @@
 \contentsline {chapter}{\nonumberline Overview Chart}{1}{}%
 \contentsline {subsection}{\nonumberline Book Theme:}{2}{}%
 \contentsline {chapter}{\nonumberline Feasts}{3}{}%
-\contentsline {subsection}{\nonumberline Passover and the Festival of Unleavened Bread}{5}{}%
+\contentsline {subsection}{\nonumberline Passover and the Festival of Unleavened Bread}{4}{}%
+\contentsline {subsubsection}{\nonumberline Biblical and historical background}{4}{}%
+\contentsline {subsubsection}{\nonumberline Passover in John}{4}{}%
+\contentsline {subsection}{\nonumberline The unnamed feast - John 5:1}{4}{}%
+\contentsline {subsection}{\nonumberline The Feast of Tabernacles or Booths}{4}{}%
+\contentsline {subsubsection}{\nonumberline Biblical and historical background}{4}{}%
+\contentsline {subsubsection}{\nonumberline Tabernacles in John}{5}{}%
+\contentsline {subsection}{\nonumberline The Feast of Dedication or Hanukkah}{5}{}%
 \contentsline {subsubsection}{\nonumberline Biblical and historical background}{5}{}%
-\contentsline {subsubsection}{\nonumberline Passover in John}{5}{}%
-\contentsline {subsection}{\nonumberline The unnamed feast - John 5:1}{5}{}%
-\contentsline {subsection}{\nonumberline The Feast of Tabernacles or Booths}{5}{}%
-\contentsline {subsubsection}{\nonumberline Biblical and historical background}{5}{}%
-\contentsline {subsubsection}{\nonumberline Tabernacles in John}{6}{}%
-\contentsline {subsection}{\nonumberline The Feast of Dedication or Hanukkah}{6}{}%
-\contentsline {subsubsection}{\nonumberline Biblical and historical background}{6}{}%
-\contentsline {subsubsection}{\nonumberline Dedication in John}{6}{}%
-\contentsline {chapter}{\nonumberline I Am Statements}{7}{}%
-\contentsline {chapter}{\nonumberline Identity of Jesus}{9}{}%
-\contentsline {chapter}{\nonumberline Atlas and Travel Routes}{11}{}%
-\contentsline {subsection}{\nonumberline 1. Regional Map \bbl@greek@ampersand Major Ministry Travel Routes}{11}{}%
-\contentsline {subsection}{\nonumberline 2. Chronological Travel Routes in the Gospel of John}{12}{}%
-\contentsline {subsection}{\nonumberline 3. Jerusalem Landmarks \bbl@greek@ampersand Passion Week Map}{13}{}%
-\contentsline {subsection}{\nonumberline 4. Complete Gazetteer of Places in the Gospel of John}{14}{}%
-\contentsline {chapter}{\nonumberline Infographics}{16}{}%
-\contentsline {chapter}{\nonumberline Observation Worksheets}{20}{}%
-\contentsline {subsection}{\nonumberline The Gospel of John (LEB)}{20}{}%
-\contentsline {section}{\nonumberline Chapter 1}{21}{}%
-\contentsline {section}{\nonumberline Chapter 2}{24}{}%
-\contentsline {section}{\nonumberline Chapter 3}{26}{}%
-\contentsline {section}{\nonumberline Chapter 4}{28}{}%
-\contentsline {section}{\nonumberline Chapter 5}{32}{}%
-\contentsline {section}{\nonumberline Chapter 6}{35}{}%
-\contentsline {section}{\nonumberline Chapter 7}{39}{}%
-\contentsline {section}{\nonumberline Chapter 8}{43}{}%
-\contentsline {section}{\nonumberline Chapter 9}{47}{}%
-\contentsline {section}{\nonumberline Chapter 10}{49}{}%
-\contentsline {section}{\nonumberline Chapter 11}{52}{}%
-\contentsline {section}{\nonumberline Chapter 12}{55}{}%
-\contentsline {section}{\nonumberline Chapter 13}{59}{}%
-\contentsline {section}{\nonumberline Chapter 14}{62}{}%
-\contentsline {section}{\nonumberline Chapter 15}{64}{}%
-\contentsline {section}{\nonumberline Chapter 16}{66}{}%
-\contentsline {section}{\nonumberline Chapter 17}{68}{}%
-\contentsline {section}{\nonumberline Chapter 18}{70}{}%
-\contentsline {section}{\nonumberline Chapter 19}{73}{}%
-\contentsline {section}{\nonumberline Chapter 20}{77}{}%
-\contentsline {section}{\nonumberline Chapter 21}{79}{}%
+\contentsline {subsubsection}{\nonumberline Dedication in John}{5}{}%
+\contentsline {chapter}{\nonumberline I Am Statements}{6}{}%
+\contentsline {chapter}{\nonumberline Identity of Jesus}{7}{}%
+\contentsline {chapter}{\nonumberline Atlas and Travel Routes}{8}{}%
+\contentsline {subsection}{\nonumberline 1. Regional Map \bbl@greek@ampersand Major Ministry Travel Routes}{8}{}%
+\contentsline {subsection}{\nonumberline 2. Chronological Travel Routes in the Gospel of John}{9}{}%
+\contentsline {subsection}{\nonumberline 3. Jerusalem Landmarks \bbl@greek@ampersand Passion Week Map}{10}{}%
+\contentsline {subsection}{\nonumberline 4. Complete Gazetteer of Places in the Gospel of John}{11}{}%
+\contentsline {chapter}{\nonumberline Observation Worksheets}{13}{}%
+\contentsline {subsection}{\nonumberline The Gospel of John (LEB)}{13}{}%
+\contentsline {section}{\nonumberline Chapter 1}{14}{}%
+\contentsline {section}{\nonumberline Chapter 2}{17}{}%
+\contentsline {section}{\nonumberline Chapter 3}{19}{}%
+\contentsline {section}{\nonumberline Chapter 4}{21}{}%
+\contentsline {section}{\nonumberline Chapter 5}{25}{}%
+\contentsline {section}{\nonumberline Chapter 6}{28}{}%
+\contentsline {section}{\nonumberline Chapter 7}{32}{}%
+\contentsline {section}{\nonumberline Chapter 8}{36}{}%
+\contentsline {section}{\nonumberline Chapter 9}{40}{}%
+\contentsline {section}{\nonumberline Chapter 10}{42}{}%
+\contentsline {section}{\nonumberline Chapter 11}{45}{}%
+\contentsline {section}{\nonumberline Chapter 12}{48}{}%
+\contentsline {section}{\nonumberline Chapter 13}{52}{}%
+\contentsline {section}{\nonumberline Chapter 14}{55}{}%
+\contentsline {section}{\nonumberline Chapter 15}{57}{}%
+\contentsline {section}{\nonumberline Chapter 16}{59}{}%
+\contentsline {section}{\nonumberline Chapter 17}{61}{}%
+\contentsline {section}{\nonumberline Chapter 18}{63}{}%
+\contentsline {section}{\nonumberline Chapter 19}{66}{}%
+\contentsline {section}{\nonumberline Chapter 20}{70}{}%
+\contentsline {section}{\nonumberline Chapter 21}{72}{}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

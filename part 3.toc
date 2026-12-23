@@ -12,72 +12,59 @@
 \contentsline {subsection}{\nonumberline 3. Reflect}{4}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{4}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Application}{5}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 19:} TBD}{6}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{6}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{6}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{6}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{6}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{7}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{7}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{7}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{7}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{8}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{9}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{9}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{10}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 20:} TBD}{11}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{11}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{11}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{11}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{11}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{12}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{12}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{12}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{12}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{13}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{14}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{14}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{15}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 21:} TBD}{16}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{16}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{16}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{16}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{16}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{17}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{17}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{17}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{17}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{18}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{19}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{19}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{20}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 22:} TBD}{21}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{21}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{21}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{21}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{21}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{22}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{22}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{22}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{22}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{23}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{24}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{24}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{25}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 23:} TBD}{26}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{26}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{26}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{26}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{26}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{27}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{27}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{27}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{27}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{28}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{29}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{29}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{30}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 24:} TBD}{31}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 19:} TBD}{7}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{7}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{7}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{7}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{7}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{8}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{8}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{8}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{8}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{9}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{10}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{10}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{11}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 20:} TBD}{13}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{13}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{13}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{13}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{13}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{14}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{14}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{14}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{14}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{15}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{16}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{16}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{17}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 21:} TBD}{19}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{19}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{19}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{19}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{19}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{20}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{20}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{20}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{20}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{21}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{22}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{22}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{23}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 22:} TBD}{25}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{25}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{25}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{25}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{25}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{26}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{26}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{26}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{26}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{27}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{28}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{28}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{29}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 23:} TBD}{31}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{31}{}%
 \contentsline {subsection}{\nonumberline 1. Read}{31}{}%
 \contentsline {subsection}{\nonumberline 2. Mark and List}{31}{}%
@@ -90,56 +77,69 @@
 \contentsline {subsection}{\nonumberline 3. Reflect}{34}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{34}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Application}{35}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 25:} TBD}{36}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{36}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{36}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{36}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{36}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{37}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{37}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{37}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{37}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{38}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{39}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{39}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{40}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 26:} TBD}{41}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{41}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{41}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{41}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{41}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{42}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{42}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{42}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{42}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{43}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{44}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{44}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{45}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 27:} TBD}{46}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{46}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{46}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{46}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{46}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{47}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{47}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{47}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{47}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{48}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{49}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{49}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{50}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 28:} TBD}{51}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{51}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{51}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{51}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{51}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{52}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{52}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{52}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{52}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{53}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{54}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{54}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{55}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 24:} TBD}{37}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{37}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{37}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{37}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{37}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{38}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{38}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{38}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{38}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{39}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{40}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{40}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{41}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 25:} TBD}{43}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{43}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{43}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{43}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{43}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{44}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{44}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{44}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{44}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{45}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{46}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{46}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{47}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 26:} TBD}{49}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{49}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{49}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{49}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{49}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{50}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{50}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{50}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{50}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{51}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{52}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{52}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{53}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 27:} TBD}{55}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{55}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{55}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{55}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{55}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{56}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{56}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{56}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{56}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{57}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{58}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{58}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{59}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 28:} TBD}{61}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{61}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{61}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{61}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{61}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{62}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{62}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{62}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{62}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{63}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{64}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{64}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{65}{}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

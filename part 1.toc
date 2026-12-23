@@ -31,62 +31,62 @@
 \contentsline {subsection}{\nonumberline 3. Reflect}{21}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{21}{}%
 \contentsline {section}{\nonumberline $\blacktriangleright $ Application}{23}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 6:} Ch 1:19-51 - The First Witnesses}{25}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{25}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{25}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{25}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{25}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{26}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{26}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{28}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{28}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{30}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{31}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{33}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{34}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 7:} Ch 2 - Water to Wine}{36}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{36}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{36}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{36}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{36}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{37}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{37}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{39}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{39}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{41}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{42}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{43}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{44}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 8:} Ch 3 - From Darkness to Light}{46}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{46}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{46}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{46}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{47}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{47}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{48}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{49}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{49}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{51}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{52}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{53}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{54}{}%
-\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 9:} Ch 4 - Living Water}{55}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{55}{}%
-\contentsline {subsection}{\nonumberline 1. Read}{55}{}%
-\contentsline {subsection}{\nonumberline 2. Mark and List}{55}{}%
-\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{55}{}%
-\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{56}{}%
-\contentsline {subsection}{\nonumberline 5. Reflect}{56}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{58}{}%
-\contentsline {subsection}{\nonumberline 1. Word Studies}{58}{}%
-\contentsline {subsection}{\nonumberline 2. Cross References}{61}{}%
-\contentsline {subsection}{\nonumberline 3. Reflect}{62}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{63}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{63}{}%
-\contentsline {section}{\nonumberline $\blacktriangleright $ Wrapping up Part 1: A Chiasmistic View}{65}{}%
-\contentsline {subsection}{\nonumberline What is a Chiasm}{65}{}%
-\contentsline {subsection}{\nonumberline What is the Chiasm in John 2-4?}{65}{}%
-\contentsline {subsection}{\nonumberline A/A': Water to Wine and Healing a Son}{66}{}%
-\contentsline {subsection}{\nonumberline B/B': Passover/Temple and The Savior of the World}{66}{}%
-\contentsline {subsection}{\nonumberline C/C': Nicodemus and The Baptist}{67}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 6:} Ch 1:19-51 - The First Witnesses}{26}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{26}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{26}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{26}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{26}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{27}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{27}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{29}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{29}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{31}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{32}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{34}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{35}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 7:} Ch 2 - Water to Wine}{38}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{38}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{38}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{38}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{38}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{39}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{39}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{41}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{41}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{43}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{44}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{45}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{46}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 8:} Ch 3 - From Darkness to Light}{49}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{49}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{49}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{49}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{50}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{50}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{51}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{52}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{52}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{54}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{55}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{56}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{57}{}%
+\contentsline {chapter}{\nonumberline \textcolor {gray}{Lesson 9:} Ch 4 - Living Water}{59}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Observation}{59}{}%
+\contentsline {subsection}{\nonumberline 1. Read}{59}{}%
+\contentsline {subsection}{\nonumberline 2. Mark and List}{59}{}%
+\contentsline {subsection}{\nonumberline 3. Find the Author's Main Points and Emphasis}{59}{}%
+\contentsline {subsection}{\nonumberline 4. Identify Textual Structures}{60}{}%
+\contentsline {subsection}{\nonumberline 5. Reflect}{60}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Interpretation}{62}{}%
+\contentsline {subsection}{\nonumberline 1. Word Studies}{62}{}%
+\contentsline {subsection}{\nonumberline 2. Cross References}{65}{}%
+\contentsline {subsection}{\nonumberline 3. Reflect}{66}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Gospel Connection}{67}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Application}{67}{}%
+\contentsline {section}{\nonumberline $\blacktriangleright $ Wrapping up Part 1: A Chiasmistic View}{69}{}%
+\contentsline {subsection}{\nonumberline What is a Chiasm}{69}{}%
+\contentsline {subsection}{\nonumberline What is the Chiasm in John 2-4?}{69}{}%
+\contentsline {subsection}{\nonumberline A/A': Water to Wine and Healing a Son}{70}{}%
+\contentsline {subsection}{\nonumberline B/B': Passover/Temple and The Savior of the World}{70}{}%
+\contentsline {subsection}{\nonumberline C/C': Nicodemus and The Baptist}{71}{}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

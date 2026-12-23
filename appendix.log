@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  17 DEC 2026 15:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 10:50
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -819,7 +819,7 @@ File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 LaTeX Warning: Unused global option(s):
     [paper].
 
-(./appendix.aux (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/infographics.aux) (./Appendix/observationworksheets.aux))
+(./appendix.aux (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/observationworksheets.aux))
 \openout1 = `appendix.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 64.
@@ -979,28 +979,25 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
  (./Appendix/overviewchart.tex
 chapter without number
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 19.
-(/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ts1lmr.fd
-File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
+
 Overfull \hbox (10.95pt too wide) in paragraph at lines 35--35
 $[]$ 
  []
 
 
-Overfull \vbox (1.69965pt too high) detected at line 104
+Overfull \vbox (1.69965pt too high) detected at line 105
  []
 
 
-Overfull \vbox (1.69965pt too high) detected at line 104
+Overfull \vbox (1.69965pt too high) detected at line 105
  []
 
 
-Overfull \vbox (1.69965pt too high) detected at line 104
+Overfull \vbox (1.69965pt too high) detected at line 105
  []
 
 )
-Overfull \hbox (10.95pt too wide) in paragraph at lines 39--80
+Overfull \hbox (10.95pt too wide) in paragraph at lines 40--80
 [] 
  []
 
@@ -1027,7 +1024,7 @@ Overfull \vbox (23.21503pt too high) has occurred while \output is active []
  [1
 
 
-{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc} <./images/logo.png>]
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc} <./images/logo.png>]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1047,7 +1044,7 @@ $[]$
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 4.
+Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [3
 
@@ -1058,21 +1055,15 @@ Package pdftex.def Info: images/logo.png  used on input line 4.
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[4]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 32.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[5])
+[4])
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 81.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[6
+[5
 
 ]
 \openout2 = `Appendix/iamstatements.aux'.
@@ -1090,18 +1081,12 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 82.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[7
+[6
 
 
 
 
 ]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 82.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[8]
 \openout2 = `Appendix/identityofjesus.aux'.
 
  (./Appendix/identityofjesus.tex
@@ -1117,28 +1102,22 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 83.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[9
+[7
 
 
 
 
 ]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 83.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[10]
 \openout2 = `Appendix/atlasandtravelroutes.aux'.
 
  (./Appendix/atlasandtravelroutes.tex
 chapter without number
-<images/atlas1.png, id=58, 406.3983pt x 497.6994pt>
+<images/atlas1.png, id=48, 406.3983pt x 497.6994pt>
 File: images/atlas1.png Graphic file (type png)
 <use images/atlas1.png>
 Package pdftex.def Info: images/atlas1.png  used on input line 7.
 (pdftex.def)             Requested size: 433.62pt x 531.05981pt.
-
+(/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ts1lmr.fd)
 Overfull \hbox (0.75172pt too wide) in paragraph at lines 88--88
 []|\T1/lmr/bx/n/10.95 Scripture|  
  []
@@ -1154,7 +1133,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 88.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[11
+[8
 
 
 
@@ -1164,8 +1143,8 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 88.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
- [12]
-<images/atlas2.png, id=66, 420.3705pt x 291.9708pt>
+ [9{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}]
+<images/atlas2.png, id=58, 420.3705pt x 291.9708pt>
 File: images/atlas2.png Graphic file (type png)
 <use images/atlas2.png>
 Package pdftex.def Info: images/atlas2.png  used on input line 95.
@@ -1181,12 +1160,12 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 97.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[13 <./images/atlas2.png>]
+[10 <./images/atlas2.png>]
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 288.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
- [14
+ [11
 
 ])
 
@@ -1194,57 +1173,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 84.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[15]
-\openout2 = `Appendix/infographics.aux'.
-
- (./Appendix/infographics.tex
-chapter without number
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 2.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[16
-
-
-
-
-]
-<images/Lesson5.png, id=81, 369.38pt x 662.475pt>
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 6.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 7.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 8.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
-
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[17
-
- <./images/Lesson5.png>]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[18])
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 85.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[19]
+[12]
 \openout2 = `Appendix/observationworksheets.aux'.
 
  (./Appendix/observationworksheets.tex
@@ -1255,7 +1184,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 6.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[20
+[13
 
 
 
@@ -1269,247 +1198,289 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[21
+[14
 
-{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}]
+]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 22.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[22]
+[15]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 30.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[23]) (./Appendix/Bible/chapter02.tex
+[16]) (./Appendix/Bible/chapter02.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 7.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[24]) (./Appendix/Bible/chapter03.tex
+[17]) (./Appendix/Bible/chapter03.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[25]
+[18]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[26]
+[19]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 16.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[27]) (./Appendix/Bible/chapter04.tex
+[20]) (./Appendix/Bible/chapter04.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 7.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[28]
+[21]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 15.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[29]
+[22]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 19.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[30]) (./Appendix/Bible/chapter05.tex
+[23]) (./Appendix/Bible/chapter05.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[31]
+[24]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[32]
+[25]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 14.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[33]) (./Appendix/Bible/chapter06.tex
+[26]) (./Appendix/Bible/chapter06.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[34]
+[27]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[35]
+[28]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[36]
+[29]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 21.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[37]
+[30]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 25.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[38]) (./Appendix/Bible/chapter07.tex
+[31]) (./Appendix/Bible/chapter07.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[39]
+[32]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[40]
+[33]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 23.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[41]) (./Appendix/Bible/chapter08.tex
+[34]) (./Appendix/Bible/chapter08.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[42]
+[35]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[43]
+[36]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 15.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[44]
+[37]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 23.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[45]) (./Appendix/Bible/chapter09.tex
+[38]) (./Appendix/Bible/chapter09.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[46]
+[39]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[47]
+[40]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[48]) (./Appendix/Bible/chapter10.tex
+[41]) (./Appendix/Bible/chapter10.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[49]
+[42]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[50]
+[43]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 17.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[51]) (./Appendix/Bible/chapter11.tex
+[44]) (./Appendix/Bible/chapter11.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 7.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[52]
+[45]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 11.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[53]
+[46]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 17.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[54]) (./Appendix/Bible/chapter12.tex
+[47]) (./Appendix/Bible/chapter12.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[55]
+[48]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 19.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[56]
+[49]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 26.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[57]
+[50]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 45.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[58]) (./Appendix/Bible/chapter13.tex
+[51]) (./Appendix/Bible/chapter13.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[59]
+[52]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[60]) (./Appendix/Bible/chapter14.tex
+[53]) (./Appendix/Bible/chapter14.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 1.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[54]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[55]) (./Appendix/Bible/chapter15.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 1.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[56]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[57]) (./Appendix/Bible/chapter16.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 1.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[58]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 9.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[59]
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 15.
+(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
+[60]) (./Appendix/Bible/chapter17.tex
+
+File: images/logo.png Graphic file (type png)
+<use images/logo.png>
+Package pdftex.def Info: images/logo.png  used on input line 7.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [61]
 
@@ -1517,29 +1488,29 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[62]) (./Appendix/Bible/chapter15.tex
+[62]) (./Appendix/Bible/chapter18.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 1.
+Package pdftex.def Info: images/logo.png  used on input line 5.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [63]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
+Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[64]) (./Appendix/Bible/chapter16.tex
+[64]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 1.
+Package pdftex.def Info: images/logo.png  used on input line 19.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[65]
+[65]) (./Appendix/Bible/chapter19.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
+Package pdftex.def Info: images/logo.png  used on input line 7.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [66]
 
@@ -1547,109 +1518,67 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 15.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[67]) (./Appendix/Bible/chapter17.tex
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 7.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[68]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 9.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[69]) (./Appendix/Bible/chapter18.tex
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 5.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[70]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 13.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[71]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 19.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[72]) (./Appendix/Bible/chapter19.tex
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 7.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[73]
-
-File: images/logo.png Graphic file (type png)
-<use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 15.
-(pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[74]
+[67]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 26.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[75]) (./Appendix/Bible/chapter20.tex
+[68]) (./Appendix/Bible/chapter20.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 4.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[76]
+[69]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[77]
+[70]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 15.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[78]) (./Appendix/Bible/chapter21.tex
+[71]) (./Appendix/Bible/chapter21.tex
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 9.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[79]
+[72]
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[80]))
+[73]))
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
-Package pdftex.def Info: images/logo.png  used on input line 86.
+Package pdftex.def Info: images/logo.png  used on input line 85.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[81] (./appendix.aux (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/infographics.aux) (./Appendix/observationworksheets.aux))
+[74] (./appendix.aux (./Appendix/overviewchart.aux) (./Appendix/feasts.aux) (./Appendix/iamstatements.aux) (./Appendix/identityofjesus.aux) (./Appendix/atlasandtravelroutes.aux) (./Appendix/observationworksheets.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 17573 strings out of 473190
- 372231 string characters out of 5715801
- 931593 words of memory out of 5000000
- 40416 multiletter control sequences out of 15000+600000
+ 17543 strings out of 473190
+ 371168 string characters out of 5715801
+ 931877 words of memory out of 5000000
+ 40393 multiletter control sequences out of 15000+600000
  649094 words of font info for 102 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,24n,120p,10954b,735s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,24n,120p,10954b,737s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/stmaryrd/stmary10.pfb>
-Output written on appendix.pdf (85 pages, 1617883 bytes).
+Output written on appendix.pdf (78 pages, 1189052 bytes).
 PDF statistics:
- 355 PDF objects out of 1000 (max. 8388607)
- 232 compressed objects within 3 object streams
+ 330 PDF objects out of 1000 (max. 8388607)
+ 216 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 21 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 16 words of extra memory for PDF output out of 10000 (max. 10000000)
 
