@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 10:41
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 18:20
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1670,11 +1670,11 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [23]
-<images/Lesson5.png, id=105, 369.38pt x 662.475pt>
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+<images/infographics/Lesson05.png, id=105, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1687,7 +1687,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 82.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[25 <./images/Lesson5.png>]
+[25 <./images/infographics/Lesson05.png>]
 \openout2 = `Lessons/L06/_control.aux'.
 
  (./Lessons/L06/_control.tex
@@ -1897,11 +1897,12 @@ Overfull \hbox (10.95pt too wide) in paragraph at lines 7--7
 $[]$ 
  []
 
-) (./Lessons/L05/infographic.tex
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+) (./Lessons/L06/infographic.tex
+<images/infographics/Lesson06.png, id=145, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson06.png Graphic file (type png)
+<use images/infographics/Lesson06.png>
+Package pdftex.def Info: images/infographics/Lesson06.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1914,7 +1915,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 83.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[37]
+[37 <./images/infographics/Lesson06.png>]
 \openout2 = `Lessons/L07/_control.aux'.
 
  (./Lessons/L07/_control.tex
@@ -2103,11 +2104,12 @@ Overfull \hbox (10.95pt too wide) in paragraph at lines 7--7
 $[]$ 
  []
 
-) (./Lessons/L05/infographic.tex
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+) (./Lessons/L07/infographic.tex
+<images/infographics/Lesson07.png, id=183, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson07.png Graphic file (type png)
+<use images/infographics/Lesson07.png>
+Package pdftex.def Info: images/infographics/Lesson07.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2120,7 +2122,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 84.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[48]
+[48 <./images/infographics/Lesson07.png>]
 \openout2 = `Lessons/L08/_control.aux'.
 
  (./Lessons/L08/_control.tex
@@ -2305,11 +2307,12 @@ Overfull \hbox (10.95pt too wide) in paragraph at lines 6--6
 $[]$ 
  []
 
-) (./Lessons/L05/infographic.tex
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+) (./Lessons/L08/infographic.tex
+<images/infographics/Lesson08.png, id=216, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson08.png Graphic file (type png)
+<use images/infographics/Lesson08.png>
+Package pdftex.def Info: images/infographics/Lesson08.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2322,7 +2325,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 85.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[58]
+[58 <./images/infographics/Lesson08.png>]
 \openout2 = `Lessons/L09/_control.aux'.
 
  (./Lessons/L09/_control.tex
@@ -2560,11 +2563,12 @@ Overfull \hbox (10.95pt too wide) in paragraph at lines 95--95
 $[]$ 
  []
 
-(./Lessons/L05/infographic.tex
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+(./Lessons/L09/infographic.tex
+<images/infographics/Lesson09.png, id=263, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson09.png Graphic file (type png)
+<use images/infographics/Lesson09.png>
+Package pdftex.def Info: images/infographics/Lesson09.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2577,25 +2581,25 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 86.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[72] (./part 1.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05/_control.aux) (./Lessons/L06/_control.aux) (./Lessons/L07/_control.aux) (./Lessons/L08/_control.aux) (./Lessons/L09/_control.aux))
+[72 <./images/infographics/Lesson09.png>] (./part 1.aux (./Lessons/L01.aux) (./Lessons/L02.aux) (./Lessons/L03.aux) (./Lessons/L04.aux) (./Lessons/L05/_control.aux) (./Lessons/L06/_control.aux) (./Lessons/L07/_control.aux) (./Lessons/L08/_control.aux) (./Lessons/L09/_control.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 24308 strings out of 473190
- 538357 string characters out of 5715801
- 1051569 words of memory out of 5000000
- 47023 multiletter control sequences out of 15000+600000
+ 24356 strings out of 473190
+ 540251 string characters out of 5715801
+ 1051573 words of memory out of 5000000
+ 47071 multiletter control sequences out of 15000+600000
  620827 words of font info for 83 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,24n,120p,10952b,592s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on "part 1.pdf" (76 pages, 1159392 bytes).
+Output written on "part 1.pdf" (76 pages, 12190791 bytes).
 PDF statistics:
- 307 PDF objects out of 1000 (max. 8388607)
+ 315 PDF objects out of 1000 (max. 8388607)
  203 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 28 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 48 words of extra memory for PDF output out of 10000 (max. 10000000)
 
