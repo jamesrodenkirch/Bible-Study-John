@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  23 DEC 2026 10:39
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  1 JAN 2027 12:35
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -989,7 +989,7 @@ File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 LaTeX Warning: Unused global option(s):
     [paper].
 
-(./part 3.aux (./Lessons/L18/_control.aux) (./Lessons/L19/_control.aux) (./Lessons/L20/_control.aux) (./Lessons/L21/_control.aux) (./Lessons/L22/_control.aux) (./Lessons/L23/_control.aux) (./Lessons/L24/_control.aux) (./Lessons/L25/_control.aux) (./Lessons/L26/_control.aux) (./Lessons/L27/_control.aux) (./Lessons/L28/_control.aux))
+(./part 3.aux)
 \openout1 = `"part 3.aux"'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 63.
@@ -1128,14 +1128,8 @@ Package pdftex.def Info: images/title.png  used on input line 69.
 [2
 
 
-] (./part 3.toc
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 2.
-)
+]
+No file "part 3".toc.
 \tf@toc=\write4
 \openout4 = `"part 3.toc"'.
 
@@ -1154,6 +1148,13 @@ LaTeX Font Info:    External font `lmex10' loaded for size
  (./Lessons/L18/_control.tex
 chapter without number
 (./Lessons/L18/observation.tex
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 16.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 16.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 16.
+
 Overfull \hbox (10.95pt too wide) in paragraph at lines 35--35
 $[]$ 
  []
@@ -1165,7 +1166,7 @@ $[]$
 
 
 
-<images/logo.png, id=25, 103.38625pt x 37.13875pt>
+<images/logo.png, id=23, 103.38625pt x 37.13875pt>
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 37.
@@ -1205,6 +1206,23 @@ LaTeX Font Info:    Trying to load font information for LGR+lmr on input line 9.
  (/usr/local/texlive/2025/texmf-dist/tex/latex/cbfonts-fd/lgrlmr.fd
 File: lgrlmr.fd 2017/07/29 v1.2 Scalable Greek Latin Modern Regular
 )
+./Lessons/L18/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1248,11 +1266,11 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [4]
-<images/Lesson5.png, id=45, 369.38pt x 662.475pt>
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+<images/infographics/Lesson05.png, id=45, 1535.7375pt x 2730.2pt>
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1265,7 +1283,7 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 77.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[6 <./images/Lesson5.png>]
+[6 <./images/infographics/Lesson05.png>]
 \openout2 = `Lessons/L19/_control.aux'.
 
  (./Lessons/L19/_control.tex
@@ -1302,6 +1320,23 @@ $[]$
  []
 
 ) (./Lessons/L19/interpretation.tex
+./Lessons/L19/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1345,10 +1380,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [10]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1398,6 +1433,23 @@ $[]$
  []
 
 ) (./Lessons/L20/interpretation.tex
+./Lessons/L20/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1441,10 +1493,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [16]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1494,6 +1546,23 @@ $[]$
  []
 
 ) (./Lessons/L21/interpretation.tex
+./Lessons/L21/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1537,10 +1606,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [22]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1590,6 +1659,23 @@ $[]$
  []
 
 ) (./Lessons/L22/interpretation.tex
+./Lessons/L22/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1633,10 +1719,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [28]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1686,6 +1772,23 @@ $[]$
  []
 
 ) (./Lessons/L23/interpretation.tex
+./Lessons/L23/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1729,10 +1832,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [34]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1782,6 +1885,23 @@ $[]$
  []
 
 ) (./Lessons/L24/interpretation.tex
+./Lessons/L24/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1825,10 +1945,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [40]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1878,6 +1998,23 @@ $[]$
  []
 
 ) (./Lessons/L25/interpretation.tex
+./Lessons/L25/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -1921,10 +2058,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [46]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -1974,6 +2111,23 @@ $[]$
  []
 
 ) (./Lessons/L26/interpretation.tex
+./Lessons/L26/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -2017,10 +2171,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [52]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2070,6 +2224,23 @@ $[]$
  []
 
 ) (./Lessons/L27/interpretation.tex
+./Lessons/L27/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -2113,10 +2284,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [58]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2166,6 +2337,23 @@ $[]$
  []
 
 ) (./Lessons/L28/interpretation.tex
+./Lessons/L28/interpretation.tex:9: Undefined control sequence.
+\lexentry ...guage {greek}{#1}} (#2) \hfill \href 
+                                                  {https://inductive.study/l...
+l.9 \lexentry{λόγος}{logos}{g3056}{VERSE}
+                                              
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+Overfull \hbox (12.31271pt too wide) in paragraph at lines 9--9
+[][]\LGR/lmr/bx/n/10.95 l�goc []\T1/lmr/m/n/10.95 (lo-gos)  https://inductive.study/lexicon/g3056[]https://inductive.study/lexicon/[]\T1/lmr/bx/n/10.95 g3056 
+ []
+
+
 
 File: images/logo.png Graphic file (type png)
 <use images/logo.png>
@@ -2209,10 +2397,10 @@ File: images/logo.png Graphic file (type png)
 Package pdftex.def Info: images/logo.png  used on input line 1.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
 [64]
-File: images/Lesson5.png Graphic file (type png)
-<use images/Lesson5.png>
-Package pdftex.def Info: images/Lesson5.png  used on input line 2.
-(pdftex.def)             Requested size: 386.69936pt x 693.53693pt.
+File: images/infographics/Lesson05.png Graphic file (type png)
+<use images/infographics/Lesson05.png>
+Package pdftex.def Info: images/infographics/Lesson05.png  used on input line 2.
+(pdftex.def)             Requested size: 394.03325pt x 700.50356pt.
 
 
 File: images/logo.png Graphic file (type png)
@@ -2225,25 +2413,33 @@ File: images/logo.png Graphic file (type png)
 <use images/logo.png>
 Package pdftex.def Info: images/logo.png  used on input line 87.
 (pdftex.def)             Requested size: 100.59688pt x 36.135pt.
-[66] (./part 3.aux (./Lessons/L18/_control.aux) (./Lessons/L19/_control.aux) (./Lessons/L20/_control.aux) (./Lessons/L21/_control.aux) (./Lessons/L22/_control.aux) (./Lessons/L23/_control.aux) (./Lessons/L24/_control.aux) (./Lessons/L25/_control.aux) (./Lessons/L26/_control.aux) (./Lessons/L27/_control.aux) (./Lessons/L28/_control.aux))
+[66]
+
+[67
+
+
+
+
+
+] (./part 3.aux (./Lessons/L18/_control.aux) (./Lessons/L19/_control.aux) (./Lessons/L20/_control.aux) (./Lessons/L21/_control.aux) (./Lessons/L22/_control.aux) (./Lessons/L23/_control.aux) (./Lessons/L24/_control.aux) (./Lessons/L25/_control.aux) (./Lessons/L26/_control.aux) (./Lessons/L27/_control.aux) (./Lessons/L28/_control.aux))
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 24478 strings out of 473190
- 545232 string characters out of 5715801
- 1047569 words of memory out of 5000000
- 47119 multiletter control sequences out of 15000+600000
+ 24444 strings out of 473190
+ 544495 string characters out of 5715801
+ 1047580 words of memory out of 5000000
+ 47109 multiletter control sequences out of 15000+600000
  620827 words of font info for 83 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  108i,23n,120p,10952b,670s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cbfonts/grxn1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb>
-Output written on "part 3.pdf" (70 pages, 1013068 bytes).
+Output written on "part 3.pdf" (71 pages, 2576526 bytes).
 PDF statistics:
- 286 PDF objects out of 1000 (max. 8388607)
- 189 compressed objects within 2 object streams
+ 289 PDF objects out of 1000 (max. 8388607)
+ 191 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
  28 words of extra memory for PDF output out of 10000 (max. 10000000)
 

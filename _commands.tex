@@ -1,7 +1,7 @@
 \newcommand{\dashedlines}[2]{
     \setlength{\parindent}{0pt}
     \foreach \n in {1,...,#1}{
-        \noindent\color{lightgray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
+        \noindent\color{gray}\hdashrule[0ex]{\linewidth}{0.5pt}{3pt 2pt}\par
     }
 }
 
@@ -9,7 +9,7 @@
   \par
   \addvspace{\baselineskip}%
   \begin{tcolorbox}[
-    colframe=lightgray, % Border color
+    colframe=gray, % Border color
     colback=white,      % Background color
     boxrule=0.8pt,      % Border thickness
     arc=4pt,            % Corner roundness (increase for rounder corners)
@@ -22,13 +22,13 @@
     after skip=0pt
   ]%
     \setlength{\parindent}{0pt}%
-    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill {\color{gray}https://inductive.study}\textbf{#3}\par
+    \textbf{\foreignlanguage{greek}{#1}} (#2) \hfill \href{https://inductive.study/lexicon/#3}{\textcolor{gray}{https://inductive.study/lexicon/}\textbf{#3}}\par
     % \vspace{\baselineskip}%
     \begin{quote}%
       #4%
     \end{quote}%
-    \questioninput{{\color{lightgray}Definition}}{5}%
-    \questioninput{{\color{lightgray}Notes}}{3}%
+    \questioninput{{\color{gray}Definition}}{5}%
+    \questioninput{{\color{gray}Notes}}{3}%
   \end{tcolorbox}%
   \par
   \addvspace{\baselineskip}%
@@ -43,7 +43,7 @@
     \textbf{#1}\par
     \vspace{\baselineskip}%
     \foreach \n in {1,...,#2}{%
-      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
+      \makebox[\linewidth][l]{\color{gray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
     }%
   \end{minipage}%
   \par
@@ -57,7 +57,7 @@
   \noindent\begin{minipage}{\linewidth}%
     \setlength{\parindent}{0pt}%
     \foreach \n in {1,...,#1}{%
-      \makebox[\linewidth][l]{\color{lightgray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
+      \makebox[\linewidth][l]{\color{gray}\hdashrule[1.75em]{\linewidth}{0.5pt}{3pt 2pt}}\par%
     }%
   \end{minipage}%
   \par
@@ -83,7 +83,7 @@
 }
 
 \newcommand{\bibleverse}[1]{%
-  \textcolor{lightgray}{\textsuperscript{#1}}\nobreak\hspace{0pt}%
+  \textcolor{gray}{\textsuperscript{#1}}\nobreak\hspace{0pt}%
 }
 
 \newcommand{\biblechapter}[1]{
@@ -95,7 +95,7 @@
 \newcommand{\chaptertheme}{%
   \addvspace{-0.25\baselineskip}%
   \noindent\textbf{Theme:}~%
-  {\color{lightgray}\leaders\hbox{\hdashrule[0pt]{5pt}{0.5pt}{3pt 2pt}}\hfill\kern0pt}%
+  {\color{gray}\leaders\hbox{\hdashrule[0pt]{5pt}{0.5pt}{3pt 2pt}}\hfill\kern0pt}%
   \par
 }
 
@@ -107,3 +107,6 @@
     \draw (-0.45ex,-0.2ex) arc (200:340:0.48ex);
   }%
 }
+
+\let\oldtextit\textit
+\renewcommand{\textit}[1]{\textcolor{gray}{\oldtextit{#1}}}
